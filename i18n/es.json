@@ -1392,16 +1392,16 @@
     "es": "Pequeños kits a pequeños precios, que preparo yo misma con mis productos favoritos. Perfectos para un pequeño regalo, un detalle para alguien importante o para darte un gusto."
   },
   "kits.bientot": {
-    "fr": "<b>D'autres kits arrivent très bientôt.</b> Écris-moi pour être prévenue dès qu'ils sont prêts.",
-    "es": "<b>Pronto llegarán más kits.</b> Escríbeme para que te avise en cuanto estén listos."
+    "fr": "<b>Tu cherches autre chose ?</b> Je peux assembler d'autres kits selon tes besoins et tes envies. Écris-moi pour qu'on en discute.",
+    "es": "<b>¿Buscas otra cosa?</b> Puedo preparar otros kits según tus necesidades y tus gustos. Escríbeme y lo hablamos."
   },
   "kits.wa": {
-    "fr": "Bonjour%20Meli%20!%20Je%20suis%20int%C3%A9ress%C3%A9e%20par%20tes%20petits%20kits%20de%20No%C3%ABl.",
-    "es": "%C2%A1Hola%20Meli!%20Me%20interesan%20tus%20peque%C3%B1os%20kits%20de%20Navidad."
+    "fr": "Bonjour%20Meli%20!%20J'aimerais%20un%20kit%20compos%C3%A9%20selon%20mes%20besoins.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20un%20kit%20preparado%20seg%C3%BAn%20mis%20necesidades."
   },
   "kits.cta": {
-    "fr": "Préviens-moi sur WhatsApp",
-    "es": "Avísame por WhatsApp"
+    "fr": "Écris-moi sur WhatsApp",
+    "es": "Escríbeme por WhatsApp"
   },
   "noel.accueil.kits": {
     "fr": "Mes petits kits",
@@ -2648,8 +2648,8 @@
     "es": "Maquillaje"
   },
   "univers.2.texte": {
-    "fr": "Mes indispensables, très bientôt.",
-    "es": "Mis imprescindibles, muy pronto."
+    "fr": "Mon kit pour les fêtes, mes baumes à lèvres, et d'autres très bientôt.",
+    "es": "Mi kit para las fiestas, mis bálsamos labiales, y otros muy pronto."
   },
   "univers.3.titre": {
     "fr": "Cheveux",
@@ -3014,5 +3014,189 @@
   "prix.eco.38": {
     "fr": "Tu économises 38,00 €",
     "es": "Ahorras 38,00 €"
+  },
+  "pack.rf.alt": {
+    "fr": "La palette Desert Sands, le mascara Royal Cherry et le rouge à lèvres mat Determined",
+    "es": "La paleta Desert Sands, la máscara Royal Cherry y el labial mate Determined"
+  },
+  "pack.rf.pour": {
+    "fr": "Pour <span class='kw'>briller</span> pendant les fêtes",
+    "es": "Para <span class='kw'>brillar</span> en las fiestas"
+  },
+  "pack.rf.nom": {
+    "fr": "Kit Regard de Fête",
+    "es": "Kit Mirada de Fiesta"
+  },
+  "pack.rf.prix": {
+    "fr": "76,60 €",
+    "es": "76,60 €"
+  },
+  "pack.rf.prix_fi": {
+    "fr": "53,62 €",
+    "es": "53,62 €"
+  },
+  "titre.pack_rf": {
+    "fr": "Kit Regard de Fête · Meli",
+    "es": "Kit Mirada de Fiesta · Meli"
+  },
+  "pack.rf.desc": {
+    "fr": "Un regard doré et une bouche chocolat pour les repas de fête. La palette Desert Sands illumine les yeux, le mascara Royal Cherry définit les cils et le rouge à lèvres mat Determined tient toute la soirée. Trois produits que j'ai choisis pour aller ensemble, dans les tons chocolat, caramel et doré.",
+    "es": "Una mirada dorada y unos labios chocolate para las cenas de fiesta. La paleta Desert Sands ilumina los ojos, la máscara Royal Cherry define las pestañas y el labial mate Determined dura toda la noche. Tres productos que elegí para que combinen, en tonos chocolate, caramelo y dorado."
+  },
+  "pack.rf.pa.nom": {
+    "fr": "Palette Oasis Desert Sands",
+    "es": "Paleta Oasis Desert Sands"
+  },
+  "pack.rf.pa.teintes": {
+    "fr": "9 teintes",
+    "es": "9 tonos"
+  },
+  "pack.rf.pa.desc": {
+    "fr": "Neuf fards aux nuances chaudes du désert, mats et irisés, du beige doré au chocolat. Pour un maquillage naturel le jour ou plus intense le soir. Textures douces, faciles à estomper.",
+    "es": "Nueve sombras en tonos cálidos del desierto, mates y brillantes, del beige dorado al chocolate. Para un maquillaje natural de día o más intenso de noche. Texturas suaves, fáciles de difuminar."
+  },
+  "prix.v.2240": {
+    "fr": "22,40 €",
+    "es": "22,40 €"
+  },
+  "pack.rf.ma.nom": {
+    "fr": "Mascara Royal Cherry",
+    "es": "Máscara Royal Cherry"
+  },
+  "pack.rf.ma.tag": {
+    "fr": "Édition limitée",
+    "es": "Edición limitada"
+  },
+  "pack.rf.ma.desc": {
+    "fr": "Un noir profond qui donne volume, longueur et courbure dès la première couche. Sa brosse en silicone sépare bien les cils. Il ne bave pas et ne s'effrite pas, plus de 12 heures de tenue.",
+    "es": "Un negro intenso que da volumen, longitud y curvatura desde la primera capa. Su cepillo de silicona separa bien las pestañas. No se corre ni se descascarilla, más de 12 horas de duración."
+  },
+  "prix.v.1862": {
+    "fr": "18,62 €",
+    "es": "18,62 €"
+  },
+  "pack.rf.ro.nom": {
+    "fr": "Rouge à lèvres mat Determined",
+    "es": "Labial mate Determined"
+  },
+  "pack.rf.ro.desc": {
+    "fr": "Une teinte chocolat intense et élégante, au fini mat velouté qui tient toute la journée. Parfaite pour les soirées de fête. Vegan et sans parabènes.",
+    "es": "Un tono chocolate intenso y elegante, con acabado mate aterciopelado que dura todo el día. Perfecto para las noches de fiesta. Vegano y sin parabenos."
+  },
+  "prix.v.1260": {
+    "fr": "12,60 €",
+    "es": "12,60 €"
+  },
+  "pack.rf.total": {
+    "fr": "Prix du kit",
+    "es": "Precio del kit"
+  },
+  "pack.rf.eco": {
+    "fr": "Tu économises 22,98 €",
+    "es": "Ahorras 22,98 €"
+  },
+  "pack.rf.pochette": {
+    "fr": "Pour Noël, je peux aussi te le remettre en main propre, dans sa pochette cadeau.",
+    "es": "Para Navidad, también puedo entregártelo en mano, en su bolsita de regalo."
+  },
+  "pack.rf.wa_cmd": {
+    "fr": "Bonjour%20Meli%20!%20J'aimerais%20commander%20le%20Kit%20Regard%20de%20F%C3%AAte.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20pedir%20el%20Kit%20Mirada%20de%20Fiesta."
+  },
+  "pack.rf.commander": {
+    "fr": "Commander ce kit",
+    "es": "Pedir este kit"
+  },
+  "pack.rf.wa": {
+    "fr": "Bonjour%20Meli%20!%20J'ai%20une%20question%20sur%20le%20Kit%20Regard%20de%20F%C3%AAte.",
+    "es": "%C2%A1Hola%20Meli!%20Tengo%20una%20pregunta%20sobre%20el%20Kit%20Mirada%20de%20Fiesta."
+  },
+  "pack.rf.tag": {
+    "fr": "3 produits",
+    "es": "3 productos"
+  },
+  "pack.pb.alt": {
+    "fr": "Les trois baumes à lèvres Perfecting Balm : myrtille, orange et fruits rouges",
+    "es": "Los tres bálsamos labiales Perfecting Balm: arándano, naranja y frutos rojos"
+  },
+  "pack.pb.pour": {
+    "fr": "Pour des lèvres <span class='kw'>douces</span> tout l'hiver",
+    "es": "Para unos labios <span class='kw'>suaves</span> todo el invierno"
+  },
+  "pack.pb.nom": {
+    "fr": "Perfecting Balm",
+    "es": "Perfecting Balm"
+  },
+  "pack.pb.tag": {
+    "fr": "3 parfums",
+    "es": "3 aromas"
+  },
+  "pack.pb.prix": {
+    "fr": "6,50 €",
+    "es": "6,50 €"
+  },
+  "prix.v.455": {
+    "fr": "4,55 €",
+    "es": "4,55 €"
+  },
+  "titre.pack_pb": {
+    "fr": "Perfecting Balm · Meli",
+    "es": "Perfecting Balm · Meli"
+  },
+  "pack.pb.desc": {
+    "fr": "Un baume à lèvres doux et nourrissant, dans un petit pot qui se glisse partout. Il hydrate en profondeur et laisse les lèvres lisses et souples toute la journée. Trois parfums au choix : une jolie idée de petit cadeau, pour toi ou à glisser dans une pochette.",
+    "es": "Un bálsamo labial suave y nutritivo, en un pequeño tarro que cabe en cualquier sitio. Hidrata en profundidad y deja los labios lisos y flexibles todo el día. Tres aromas a elegir: una bonita idea de pequeño regalo, para ti o para meter en una bolsita."
+  },
+  "pack.pb.fr.nom": {
+    "fr": "Fruits rouges",
+    "es": "Frutos rojos"
+  },
+  "pack.pb.fr.desc": {
+    "fr": "Le pot rose, au parfum gourmand de fruits rouges.",
+    "es": "El tarro rosa, con un dulce aroma a frutos rojos."
+  },
+  "pack.pb.my.nom": {
+    "fr": "Myrtille",
+    "es": "Arándano"
+  },
+  "pack.pb.my.desc": {
+    "fr": "Le pot bleu, au parfum de myrtille.",
+    "es": "El tarro azul, con aroma a arándano."
+  },
+  "pack.pb.or.nom": {
+    "fr": "Orange",
+    "es": "Naranja"
+  },
+  "pack.pb.or.desc": {
+    "fr": "Le pot orange, au parfum frais d'orange.",
+    "es": "El tarro naranja, con un fresco aroma a naranja."
+  },
+  "pack.pb.total": {
+    "fr": "Le prix d'un baume",
+    "es": "Precio de un bálsamo"
+  },
+  "pack.pb.eco": {
+    "fr": "Tu économises 1,95 €",
+    "es": "Ahorras 1,95 €"
+  },
+  "pack.pb.boutique": {
+    "fr": "Voir les 3 parfums dans ma boutique",
+    "es": "Ver los 3 aromas en mi tienda"
+  },
+  "pack.pb.wa": {
+    "fr": "Bonjour%20Meli%20!%20J'ai%20une%20question%20sur%20les%20baumes%20%C3%A0%20l%C3%A8vres.",
+    "es": "%C2%A1Hola%20Meli!%20Tengo%20una%20pregunta%20sobre%20los%20b%C3%A1lsamos%20labiales."
+  },
+  "pack.rf.balm.nom": {
+    "fr": "Baume à lèvres Perfecting Balm",
+    "es": "Bálsamo labial Perfecting Balm"
+  },
+  "pack.rf.balm.desc": {
+    "fr": "Le petit plus à glisser dans la pochette : un baume doux et nourrissant, en fruits rouges, myrtille ou orange.",
+    "es": "El pequeño extra para meter en la bolsita: un bálsamo suave y nutritivo, de frutos rojos, arándano o naranja."
+  },
+  "pack.rf.balm.lien": {
+    "fr": "Voir les 3 parfums",
+    "es": "Ver los 3 aromas"
   }
 }

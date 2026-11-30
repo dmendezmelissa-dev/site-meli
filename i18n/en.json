@@ -1392,16 +1392,16 @@
     "en": "Little kits at little prices, that I put together myself with my favourite products. Perfect for a small gift, a kind thought for someone who matters, or a treat for yourself."
   },
   "kits.bientot": {
-    "fr": "<b>D'autres kits arrivent très bientôt.</b> Écris-moi pour être prévenue dès qu'ils sont prêts.",
-    "en": "<b>More kits are coming very soon.</b> Message me to be told as soon as they're ready."
+    "fr": "<b>Tu cherches autre chose ?</b> Je peux assembler d'autres kits selon tes besoins et tes envies. Écris-moi pour qu'on en discute.",
+    "en": "<b>Looking for something else?</b> I can put together other kits to suit your needs and tastes. Message me and we'll talk about it."
   },
   "kits.wa": {
-    "fr": "Bonjour%20Meli%20!%20Je%20suis%20int%C3%A9ress%C3%A9e%20par%20tes%20petits%20kits%20de%20No%C3%ABl.",
-    "en": "Hi%20Meli!%20I'm%20interested%20in%20your%20little%20Christmas%20kits."
+    "fr": "Bonjour%20Meli%20!%20J'aimerais%20un%20kit%20compos%C3%A9%20selon%20mes%20besoins.",
+    "en": "Hi%20Meli!%20I'd%20like%20a%20kit%20put%20together%20for%20my%20needs."
   },
   "kits.cta": {
-    "fr": "Préviens-moi sur WhatsApp",
-    "en": "Let me know on WhatsApp"
+    "fr": "Écris-moi sur WhatsApp",
+    "en": "Message me on WhatsApp"
   },
   "noel.accueil.kits": {
     "fr": "Mes petits kits",
@@ -2648,8 +2648,8 @@
     "en": "Make-up"
   },
   "univers.2.texte": {
-    "fr": "Mes indispensables, très bientôt.",
-    "en": "My essentials, coming very soon."
+    "fr": "Mon kit pour les fêtes, mes baumes à lèvres, et d'autres très bientôt.",
+    "en": "My holiday kit, my lip balms, and more very soon."
   },
   "univers.3.titre": {
     "fr": "Cheveux",
@@ -3014,5 +3014,189 @@
   "prix.eco.38": {
     "fr": "Tu économises 38,00 €",
     "en": "You save €38.00"
+  },
+  "pack.rf.alt": {
+    "fr": "La palette Desert Sands, le mascara Royal Cherry et le rouge à lèvres mat Determined",
+    "en": "The Desert Sands palette, the Royal Cherry mascara and the Determined matte lipstick"
+  },
+  "pack.rf.pour": {
+    "fr": "Pour <span class='kw'>briller</span> pendant les fêtes",
+    "en": "To <span class='kw'>shine</span> through the holidays"
+  },
+  "pack.rf.nom": {
+    "fr": "Kit Regard de Fête",
+    "en": "Party Look Kit"
+  },
+  "pack.rf.prix": {
+    "fr": "76,60 €",
+    "en": "€76.60"
+  },
+  "pack.rf.prix_fi": {
+    "fr": "53,62 €",
+    "en": "€53.62"
+  },
+  "titre.pack_rf": {
+    "fr": "Kit Regard de Fête · Meli",
+    "en": "Party Look Kit · Meli"
+  },
+  "pack.rf.desc": {
+    "fr": "Un regard doré et une bouche chocolat pour les repas de fête. La palette Desert Sands illumine les yeux, le mascara Royal Cherry définit les cils et le rouge à lèvres mat Determined tient toute la soirée. Trois produits que j'ai choisis pour aller ensemble, dans les tons chocolat, caramel et doré.",
+    "en": "Golden eyes and chocolate lips for your holiday dinners. The Desert Sands palette brightens the eyes, the Royal Cherry mascara defines the lashes and the Determined matte lipstick lasts all evening. Three products I picked to go together, in chocolate, caramel and gold tones."
+  },
+  "pack.rf.pa.nom": {
+    "fr": "Palette Oasis Desert Sands",
+    "en": "Oasis Desert Sands palette"
+  },
+  "pack.rf.pa.teintes": {
+    "fr": "9 teintes",
+    "en": "9 shades"
+  },
+  "pack.rf.pa.desc": {
+    "fr": "Neuf fards aux nuances chaudes du désert, mats et irisés, du beige doré au chocolat. Pour un maquillage naturel le jour ou plus intense le soir. Textures douces, faciles à estomper.",
+    "en": "Nine eyeshadows in warm desert shades, matte and shimmery, from golden beige to chocolate. For a natural look by day or a more intense one at night. Soft textures that blend easily."
+  },
+  "prix.v.2240": {
+    "fr": "22,40 €",
+    "en": "€22.40"
+  },
+  "pack.rf.ma.nom": {
+    "fr": "Mascara Royal Cherry",
+    "en": "Royal Cherry mascara"
+  },
+  "pack.rf.ma.tag": {
+    "fr": "Édition limitée",
+    "en": "Limited edition"
+  },
+  "pack.rf.ma.desc": {
+    "fr": "Un noir profond qui donne volume, longueur et courbure dès la première couche. Sa brosse en silicone sépare bien les cils. Il ne bave pas et ne s'effrite pas, plus de 12 heures de tenue.",
+    "en": "A deep black that gives volume, length and curl from the first coat. Its silicone brush separates the lashes well. No smudging, no flaking, over 12 hours of wear."
+  },
+  "prix.v.1862": {
+    "fr": "18,62 €",
+    "en": "€18.62"
+  },
+  "pack.rf.ro.nom": {
+    "fr": "Rouge à lèvres mat Determined",
+    "en": "Determined matte lipstick"
+  },
+  "pack.rf.ro.desc": {
+    "fr": "Une teinte chocolat intense et élégante, au fini mat velouté qui tient toute la journée. Parfaite pour les soirées de fête. Vegan et sans parabènes.",
+    "en": "An intense, elegant chocolate shade with a velvety matte finish that lasts all day. Perfect for party nights. Vegan and paraben free."
+  },
+  "prix.v.1260": {
+    "fr": "12,60 €",
+    "en": "€12.60"
+  },
+  "pack.rf.total": {
+    "fr": "Prix du kit",
+    "en": "Kit price"
+  },
+  "pack.rf.eco": {
+    "fr": "Tu économises 22,98 €",
+    "en": "You save €22.98"
+  },
+  "pack.rf.pochette": {
+    "fr": "Pour Noël, je peux aussi te le remettre en main propre, dans sa pochette cadeau.",
+    "en": "For Christmas, I can also hand it to you in person, in its gift pouch."
+  },
+  "pack.rf.wa_cmd": {
+    "fr": "Bonjour%20Meli%20!%20J'aimerais%20commander%20le%20Kit%20Regard%20de%20F%C3%AAte.",
+    "en": "Hi%20Meli!%20I'd%20like%20to%20order%20the%20Party%20Look%20Kit."
+  },
+  "pack.rf.commander": {
+    "fr": "Commander ce kit",
+    "en": "Order this kit"
+  },
+  "pack.rf.wa": {
+    "fr": "Bonjour%20Meli%20!%20J'ai%20une%20question%20sur%20le%20Kit%20Regard%20de%20F%C3%AAte.",
+    "en": "Hi%20Meli!%20I%20have%20a%20question%20about%20the%20Party%20Look%20Kit."
+  },
+  "pack.rf.tag": {
+    "fr": "3 produits",
+    "en": "3 products"
+  },
+  "pack.pb.alt": {
+    "fr": "Les trois baumes à lèvres Perfecting Balm : myrtille, orange et fruits rouges",
+    "en": "The three Perfecting Balm lip balms: blueberry, orange and red berries"
+  },
+  "pack.pb.pour": {
+    "fr": "Pour des lèvres <span class='kw'>douces</span> tout l'hiver",
+    "en": "For <span class='kw'>soft</span> lips all winter"
+  },
+  "pack.pb.nom": {
+    "fr": "Perfecting Balm",
+    "en": "Perfecting Balm"
+  },
+  "pack.pb.tag": {
+    "fr": "3 parfums",
+    "en": "3 scents"
+  },
+  "pack.pb.prix": {
+    "fr": "6,50 €",
+    "en": "€6.50"
+  },
+  "prix.v.455": {
+    "fr": "4,55 €",
+    "en": "€4.55"
+  },
+  "titre.pack_pb": {
+    "fr": "Perfecting Balm · Meli",
+    "en": "Perfecting Balm · Meli"
+  },
+  "pack.pb.desc": {
+    "fr": "Un baume à lèvres doux et nourrissant, dans un petit pot qui se glisse partout. Il hydrate en profondeur et laisse les lèvres lisses et souples toute la journée. Trois parfums au choix : une jolie idée de petit cadeau, pour toi ou à glisser dans une pochette.",
+    "en": "A soft, nourishing lip balm in a little pot that fits anywhere. It deeply moisturises and leaves lips smooth and supple all day. Three scents to choose from: a lovely little gift idea, for you or to slip into a pouch."
+  },
+  "pack.pb.fr.nom": {
+    "fr": "Fruits rouges",
+    "en": "Red berries"
+  },
+  "pack.pb.fr.desc": {
+    "fr": "Le pot rose, au parfum gourmand de fruits rouges.",
+    "en": "The pink pot, with a sweet red berry scent."
+  },
+  "pack.pb.my.nom": {
+    "fr": "Myrtille",
+    "en": "Blueberry"
+  },
+  "pack.pb.my.desc": {
+    "fr": "Le pot bleu, au parfum de myrtille.",
+    "en": "The blue pot, with a blueberry scent."
+  },
+  "pack.pb.or.nom": {
+    "fr": "Orange",
+    "en": "Orange"
+  },
+  "pack.pb.or.desc": {
+    "fr": "Le pot orange, au parfum frais d'orange.",
+    "en": "The orange pot, with a fresh orange scent."
+  },
+  "pack.pb.total": {
+    "fr": "Le prix d'un baume",
+    "en": "Price per balm"
+  },
+  "pack.pb.eco": {
+    "fr": "Tu économises 1,95 €",
+    "en": "You save €1.95"
+  },
+  "pack.pb.boutique": {
+    "fr": "Voir les 3 parfums dans ma boutique",
+    "en": "See the 3 scents in my shop"
+  },
+  "pack.pb.wa": {
+    "fr": "Bonjour%20Meli%20!%20J'ai%20une%20question%20sur%20les%20baumes%20%C3%A0%20l%C3%A8vres.",
+    "en": "Hi%20Meli!%20I%20have%20a%20question%20about%20the%20lip%20balms."
+  },
+  "pack.rf.balm.nom": {
+    "fr": "Baume à lèvres Perfecting Balm",
+    "en": "Perfecting Balm lip balm"
+  },
+  "pack.rf.balm.desc": {
+    "fr": "Le petit plus à glisser dans la pochette : un baume doux et nourrissant, en fruits rouges, myrtille ou orange.",
+    "en": "The little extra to slip into the pouch: a soft, nourishing balm in red berries, blueberry or orange."
+  },
+  "pack.rf.balm.lien": {
+    "fr": "Voir les 3 parfums",
+    "en": "See the 3 scents"
   }
 }
