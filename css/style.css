@@ -1302,3 +1302,7 @@ h1, h2, .encart-titre { text-wrap: balance; }
   .bf-compte span { min-width: 0; flex: 1; }
   .bf-btn { width: 100%; justify-content: center; }
 }
+
+/* Petite étoile de renvoi (autres palettes) */
+.etoile { color: var(--terra); font-weight: 700; margin-left: 1px; }
+.note-etoile { margin: 10px 0 18px; text-align: left; }

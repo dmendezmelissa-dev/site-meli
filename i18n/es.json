@@ -3028,12 +3028,12 @@
     "es": "Kit Mirada de Fiesta"
   },
   "pack.rf.prix": {
-    "fr": "76,60 €",
-    "es": "76,60 €"
+    "fr": "41,90 €",
+    "es": "41,90 €"
   },
   "pack.rf.prix_fi": {
-    "fr": "53,62 €",
-    "es": "53,62 €"
+    "fr": "29,33 €",
+    "es": "29,33 €"
   },
   "titre.pack_rf": {
     "fr": "Kit Regard de Fête · Meli",
@@ -3092,8 +3092,8 @@
     "es": "Precio del kit"
   },
   "pack.rf.eco": {
-    "fr": "Tu économises 22,98 €",
-    "es": "Ahorras 22,98 €"
+    "fr": "Tu économises 12,57 €",
+    "es": "Ahorras 12,57 €"
   },
   "pack.rf.pochette": {
     "fr": "Pour Noël, je peux aussi te le remettre en main propre, dans sa pochette cadeau.",
@@ -3198,5 +3198,21 @@
   "pack.rf.balm.lien": {
     "fr": "Voir les 3 parfums",
     "es": "Ver los 3 aromas"
+  },
+  "pack.rf.autres_palettes": {
+    "fr": "* D'autres palettes sont disponibles : écris-moi, je t'aide à choisir la tienne.",
+    "es": "* Hay otras paletas disponibles: escríbeme y te ayudo a elegir la tuya."
+  },
+  "prix.v.1120": {
+    "fr": "11,20 €",
+    "es": "11,20 €"
+  },
+  "prix.v.931": {
+    "fr": "9,31 €",
+    "es": "9,31 €"
+  },
+  "prix.v.882": {
+    "fr": "8,82 €",
+    "es": "8,82 €"
   }
 }

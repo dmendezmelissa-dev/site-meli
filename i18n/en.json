@@ -3028,12 +3028,12 @@
     "en": "Party Look Kit"
   },
   "pack.rf.prix": {
-    "fr": "76,60 €",
-    "en": "€76.60"
+    "fr": "41,90 €",
+    "en": "€41.90"
   },
   "pack.rf.prix_fi": {
-    "fr": "53,62 €",
-    "en": "€53.62"
+    "fr": "29,33 €",
+    "en": "€29.33"
   },
   "titre.pack_rf": {
     "fr": "Kit Regard de Fête · Meli",
@@ -3092,8 +3092,8 @@
     "en": "Kit price"
   },
   "pack.rf.eco": {
-    "fr": "Tu économises 22,98 €",
-    "en": "You save €22.98"
+    "fr": "Tu économises 12,57 €",
+    "en": "You save €12.57"
   },
   "pack.rf.pochette": {
     "fr": "Pour Noël, je peux aussi te le remettre en main propre, dans sa pochette cadeau.",
@@ -3198,5 +3198,21 @@
   "pack.rf.balm.lien": {
     "fr": "Voir les 3 parfums",
     "en": "See the 3 scents"
+  },
+  "pack.rf.autres_palettes": {
+    "fr": "* D'autres palettes sont disponibles : écris-moi, je t'aide à choisir la tienne.",
+    "en": "* Other palettes are available: message me and I'll help you choose yours."
+  },
+  "prix.v.1120": {
+    "fr": "11,20 €",
+    "en": "€11.20"
+  },
+  "prix.v.931": {
+    "fr": "9,31 €",
+    "en": "€9.31"
+  },
+  "prix.v.882": {
+    "fr": "8,82 €",
+    "en": "€8.82"
   }
 }
