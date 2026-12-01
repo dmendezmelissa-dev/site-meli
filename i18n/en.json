@@ -3302,5 +3302,189 @@
   "mq.boutique": {
     "fr": "Voir ma boutique",
     "en": "Visit my shop"
+  },
+  "stock.gl.prix2": {
+    "fr": "ou 9,90 € l'unité",
+    "en": "or €9.90 each"
+  },
+  "stock.gl.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20les%20baumes%20%C3%A0%20l%C3%A8vres%20Glowy%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Glowy%20lip%20balms%20from%20your%20stock."
+  },
+  "stock.gl.nom": {
+    "fr": "Baumes à lèvres Glowy",
+    "en": "Glowy lip balms"
+  },
+  "stock.gl.desc": {
+    "fr": "Aux peptides, fini glacé et lumineux. Vanilla, Toasted Cinnamon et Frosted Pink.",
+    "en": "With peptides, for a glossy, glowing finish. Vanilla, Toasted Cinnamon and Frosted Pink."
+  },
+  "stock.gl.prix": {
+    "fr": "25 € <small>les trois</small>",
+    "en": "€25 <small>for all three</small>"
+  },
+  "stock.rd.prix2": {
+    "fr": "<s>32 €</s>",
+    "en": "<s>€32</s>"
+  },
+  "stock.rd.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20palette%20Rose%20Dune%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Rose%20Dune%20palette%20from%20your%20stock."
+  },
+  "stock.rd.nom": {
+    "fr": "Palette Rose Dune",
+    "en": "Rose Dune palette"
+  },
+  "stock.rd.desc": {
+    "fr": "9 fards rosés et sablés, mats et nacrés, avec miroir.",
+    "en": "9 rosy, sandy shades, matte and pearly, with a mirror."
+  },
+  "stock.rd.prix": {
+    "fr": "16 €",
+    "en": "€16"
+  },
+  "stock.il.prix2": {
+    "fr": "<s>21,50 €</s>",
+    "en": "<s>€21.50</s>"
+  },
+  "stock.il.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20l'eyeliner%20Ink%20Liner%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Ink%20Liner%20eyeliner%20from%20your%20stock."
+  },
+  "stock.il.nom": {
+    "fr": "Eyeliner Ink Liner",
+    "en": "Ink Liner eyeliner"
+  },
+  "stock.il.desc": {
+    "fr": "Feutre noir intense, fini mat, résiste à l'eau.",
+    "en": "Intense black felt-tip, matte finish, water resistant."
+  },
+  "stock.il.prix": {
+    "fr": "10,75 €",
+    "en": "€10.75"
+  },
+  "stock.lr.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20routine%20Lumi%20Radiance%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Lumi%20Radiance%20routine%20from%20your%20stock."
+  },
+  "stock.lr.nom": {
+    "fr": "Routine éclat Lumi Radiance",
+    "en": "Lumi Radiance glow routine"
+  },
+  "stock.lr.desc": {
+    "fr": "Gel nettoyant 15,50&nbsp;€, tonique 15,50&nbsp;€ (2&nbsp;dispo), sérum 30&nbsp;€. Pour un teint plus lumineux.",
+    "en": "Cleansing gel €15.50, toner €15.50 (2&nbsp;available), serum €30. For a brighter-looking complexion."
+  },
+  "stock.lr.prix": {
+    "fr": "<small>dès</small> 15,50 €",
+    "en": "<small>from</small> €15.50"
+  },
+  "stock.aq.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20contour%20des%20yeux%20Aqua%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Aqua%20eye%20cream%20from%20your%20stock."
+  },
+  "stock.aq.nom": {
+    "fr": "Contour des yeux Aqua",
+    "en": "Aqua eye cream"
+  },
+  "stock.aq.desc": {
+    "fr": "Crème très hydratante pour un regard reposé et lumineux.",
+    "en": "A very moisturising cream for rested, radiant-looking eyes."
+  },
+  "stock.aq.prix": {
+    "fr": "15,50 €",
+    "en": "€15.50"
+  },
+  "stock.tt.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20baume%20cr%C3%A8me%20Tea%20Tree%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Tea%20Tree%20cream%20balm%20from%20your%20stock."
+  },
+  "stock.tt.nom": {
+    "fr": "Baume crème Tea Tree",
+    "en": "Tea Tree cream balm"
+  },
+  "stock.tt.desc": {
+    "fr": "Nourrissant et purifiant, pour les peaux à imperfections.",
+    "en": "Nourishing and purifying, for blemish-prone skin."
+  },
+  "stock.tt.prix": {
+    "fr": "19 €",
+    "en": "€19"
+  },
+  "stock.b12.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20Vitamine%20B12%20en%20spray%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Vitamin%20B12%20spray%20from%20your%20stock."
+  },
+  "stock.b12.nom": {
+    "fr": "Vitamine B12 en spray",
+    "en": "Vitamin B12 spray"
+  },
+  "stock.b12.desc": {
+    "fr": "Goût fraise. La vitamine B12 contribue à réduire la fatigue.",
+    "en": "Strawberry flavour. Vitamin B12 contributes to the reduction of tiredness and fatigue."
+  },
+  "stock.b12.prix": {
+    "fr": "25 €",
+    "en": "€25"
+  },
+  "stock.cm.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20Calcium%2C%20Magn%C3%A9sium%20et%20Collag%C3%A8ne%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Calcium%2C%20Magnesium%20and%20Collagen%20from%20your%20stock."
+  },
+  "stock.cm.nom": {
+    "fr": "Calcium, Magnésium, Collagène",
+    "en": "Calcium, Magnesium, Collagen"
+  },
+  "stock.cm.desc": {
+    "fr": "30 comprimés. Le magnésium contribue à réduire la fatigue.",
+    "en": "30 tablets. Magnesium contributes to the reduction of tiredness and fatigue."
+  },
+  "stock.cm.prix": {
+    "fr": "20 €",
+    "en": "€20"
+  },
+  "stock.reserver": {
+    "fr": "Réserver",
+    "en": "Reserve"
+  },
+  "titre.stock": {
+    "fr": "En stock chez moi · Meli",
+    "en": "In stock with me · Meli"
+  },
+  "stock.surtitre": {
+    "fr": "Dispo tout de suite",
+    "en": "Available right now"
+  },
+  "stock.titre": {
+    "fr": "En stock <span class=\"kw\">chez moi</span>",
+    "en": "In stock <span class=\"kw\">with me</span>"
+  },
+  "stock.intro": {
+    "fr": "Pas besoin d'attendre la livraison : ces produits sont chez moi, je te les donne en main propre ou je te les envoie. Ce sont des pièces uniques, alors premier arrivé, premier servi !",
+    "en": "No need to wait for delivery: these products are at my place, I can hand them to you or send them to you. They are one-offs, so first come, first served!"
+  },
+  "stock.note": {
+    "fr": "Vitamine B12 et Calcium, Magnésium, Collagène sont des compléments alimentaires : à utiliser dans le cadre d'une alimentation variée et équilibrée et d'un mode de vie sain.",
+    "en": "Vitamin B12 and Calcium, Magnesium, Collagen are food supplements: to be used as part of a varied, balanced diet and a healthy lifestyle."
+  },
+  "stock.acc.titre": {
+    "fr": "En stock <span class=\"kw\">chez moi</span>",
+    "en": "In stock <span class=\"kw\">with me</span>"
+  },
+  "stock.acc.texte": {
+    "fr": "Pas besoin d'attendre la livraison : je te les donne en main propre ou je te les envoie.",
+    "en": "No need to wait for delivery: I can hand them to you or send them to you."
+  },
+  "stock.acc.lien": {
+    "fr": "Voir mon stock",
+    "en": "See my stock"
+  },
+  "univers.5.titre": {
+    "fr": "En stock chez moi",
+    "en": "In stock with me"
+  },
+  "univers.5.texte": {
+    "fr": "Des produits dispo tout de suite, sans attendre la livraison.",
+    "en": "Products available right away, no waiting for delivery."
   }
 }

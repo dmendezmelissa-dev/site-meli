@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="x-default" href="../../en/sophie/index.html">
   <link rel="preload" href="../../fonts/lora-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../../fonts/quicksand-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../css/style.css?v=e655ccbe">
+  <link rel="stylesheet" href="../../css/style.css?v=4a8b5b4e">
   <script>document.documentElement.classList.add("js");</script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="43b8bd1e-d7c6-4fc1-996d-8f5ff3d25c3b"></script>
 </head>
@@ -290,7 +290,7 @@
       if (parcours.length >= 2) { history.back(); return; }
       var nom = location.hash.replace('#', '');
       remplace = true;
-      location.replace('#' + (nom.indexOf('kit-') === 0 ? 'offres-kits' : nom.indexOf('offres-') === 0 ? 'offres' : (nom.indexOf('equipe-') === 0 ? 'equipe' : (nom.indexOf('pack') === 0 && nom !== 'packs' ? (document.querySelector('a.kit-carte[href="#' + nom + '"]') ? 'packs-' + document.querySelector('a.kit-carte[href="#' + nom + '"]').closest('.groupe').dataset.cat : 'packs') : 'accueil'))));
+      location.replace('#' + (nom === 'stock' ? 'packs' : nom.indexOf('kit-') === 0 ? 'offres-kits' : nom.indexOf('offres-') === 0 ? 'offres' : (nom.indexOf('equipe-') === 0 ? 'equipe' : (nom.indexOf('pack') === 0 && nom !== 'packs' ? (document.querySelector('a.kit-carte[href="#' + nom + '"]') ? 'packs-' + document.querySelector('a.kit-carte[href="#' + nom + '"]').closest('.groupe').dataset.cat : 'packs') : 'accueil'))));
     });
 
     function afficher() {
@@ -311,7 +311,7 @@
         if (ok && p.dataset.titre) titre = p.dataset.titre;
       });
       document.body.dataset.page = nom;
-      var rubrique = (nom.indexOf('offres-') === 0 || nom.indexOf('kit-') === 0) ? 'offres' : (nom.indexOf('equipe') === 0 ? 'equipe' : (nom.indexOf('pack-') === 0 ? 'packs' : nom));
+      var rubrique = (nom.indexOf('offres-') === 0 || nom.indexOf('kit-') === 0) ? 'offres' : (nom.indexOf('equipe') === 0 ? 'equipe' : (nom.indexOf('pack-') === 0 || nom === 'stock' ? 'packs' : nom));
       document.querySelectorAll('.onglets-equipe a').forEach(function (a) {
         var ok = a.getAttribute('href') === '#' + nom;
         a.classList.toggle('actif', ok);

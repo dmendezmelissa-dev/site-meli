@@ -30,6 +30,7 @@
           <a href="#packs-maquillage">[[cat.maquillage|Maquillage]]</a>
           <a href="#packs-cheveux">[[cat.cheveux|Cheveux]]</a>
           <a href="#packs-visage">[[cat.visage|Soins visage]]</a>
+          <a href="#stock">[[univers.5.titre|En stock chez moi]]</a>
         </div></div>
       </div>
       <a href="#offres">[[menu.offres|Offres]]</a>
@@ -156,6 +157,21 @@
           <span><span data-fin="2026-12-13">[[mq.texte1|Jusqu'au 13 décembre, ton maquillage préféré est en promo. Et tout le mois de décembre, -30 % sur les rouges à lèvres.]]</span><span data-debut="2026-12-14" data-fin="2026-12-30">[[mq.texte2|Tout le mois de décembre, -30 % sur les rouges à lèvres.]]</span></span>
         </span>
         <span class="btn creme">[[mq.lien|Voir le maquillage]]</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Accueil : stock disponible tout de suite (mène à #stock) -->
+  <section class="page stock-accueil" data-page="accueil">
+    <div class="wrap">
+      <a class="stock-bande reveal" href="#stock">
+        <span class="stock-bande-txt">
+          <span class="eyebrow">[[stock.surtitre|Dispo tout de suite]]</span>
+          <b>[[stock.acc.titre|En stock <span class="kw">chez moi</span>]]</b>
+          <span>[[stock.acc.texte|Pas besoin d'attendre la livraison : je te les donne en main propre ou je te les envoie.]]</span>
+        </span>
+        <span class="stock-bande-photos" aria-hidden="true"><img src="{{root}}images/stock-glowy.webp" width="600" height="560" alt="" loading="lazy"><img src="{{root}}images/stock-rosedune.webp" width="600" height="560" alt="" loading="lazy"><img src="{{root}}images/stock-lumi.webp" width="600" height="560" alt="" loading="lazy"></span>
+        <span class="btn plein">[[stock.acc.lien|Voir mon stock]]</span>
       </a>
     </div>
   </section>
@@ -389,6 +405,7 @@
           <a class="raccourci reveal" href="#packs-maquillage"><span class="num">02</span><b>[[univers.2.titre|Maquillage]]</b><span>[[univers.2.texte|Mon kit pour les fêtes, mes baumes à lèvres, et d'autres très bientôt.]]</span><i>[[univers.lien|Découvrir]]</i></a>
           <a class="raccourci reveal" href="#packs-cheveux"><span class="num">03</span><b>[[univers.3.titre|Cheveux]]</b><span>[[univers.3.texte3|Mes routines pour des cheveux réparés et plus forts.]]</span><i>[[univers.lien|Découvrir]]</i></a>
           <a class="raccourci reveal" href="#packs-visage"><span class="num">04</span><b>[[univers.4.titre|Soins visage]]</b><span>[[univers.4.texte|Le petit test pour trouver la routine de ta peau.]]</span><i>[[univers.lien|Découvrir]]</i></a>
+          <a class="raccourci raccourci-stock reveal" href="#stock"><span class="num">05</span><b>[[univers.5.titre|En stock chez moi]]</b><span>[[univers.5.texte|Des produits dispo tout de suite, sans attendre la livraison.]]</span><i>[[univers.lien|Découvrir]]</i></a>
         </div>
       </div>
 
@@ -1097,6 +1114,77 @@
           <p class="petit">[[pack.stock|Certains produits sont parfois en stock chez moi : écris-moi pour vérifier.]]</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- En stock chez moi : produits disponibles tout de suite. Pour retirer un produit vendu, supprimer son <article>. -->
+  <section class="page stock" data-page="stock" data-titre="[[titre.stock|En stock chez moi · Meli]]">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">[[stock.surtitre|Dispo tout de suite]]</p>
+        <h2>[[stock.titre|En stock <span class="kw">chez moi</span>]]</h2>
+        <div class="rule"></div>
+        <p class="intro">[[stock.intro|Pas besoin d'attendre la livraison : ces produits sont chez moi, je te les donne en main propre ou je te les envoie. Ce sont des pièces uniques, alors premier arrivé, premier servi !]]</p>
+      </div>
+      <div class="stock-grille">
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="{{root}}images/stock-glowy.webp" width="600" height="560" alt="Glowy Peptide Lip Balm Vanilla, Toasted Cinnamon, Frosted Pink" loading="lazy"><img class="stock-deco stock-deco-gl" src="{{root}}images/stock-deco-gl.webp" width="178" height="134" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>[[stock.gl.nom|Baumes à lèvres Glowy]]</h3>
+            <p class="stock-desc">[[stock.gl.desc|Aux peptides, fini glacé et lumineux. Vanilla, Toasted Cinnamon et Frosted Pink.]]</p>
+            <p class="stock-prix"><span class="stock-pastille">[[stock.gl.prix|25 € <small>les trois</small>]]</span> <span class="stock-prix2">[[stock.gl.prix2|ou 9,90 € l'unité]]</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=[[stock.gl.wa|Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20les%20baumes%20%C3%A0%20l%C3%A8vres%20Glowy%20de%20ton%20stock.]]" target="_blank" rel="noopener">[[stock.reserver|Réserver]]</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="{{root}}images/stock-rosedune.webp" width="600" height="560" alt="Palette Oasis Rose Dune" loading="lazy"><img class="stock-deco stock-deco-rd" src="{{root}}images/stock-deco-rd.webp" width="232" height="146" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>[[stock.rd.nom|Palette Rose Dune]]</h3>
+            <p class="stock-desc">[[stock.rd.desc|9 fards rosés et sablés, mats et nacrés, avec miroir.]]</p>
+            <p class="stock-prix"><span class="stock-pastille">[[stock.rd.prix|16 €]]</span> <span class="stock-prix2">[[stock.rd.prix2|<s>32 €</s>]]</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=[[stock.rd.wa|Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20palette%20Rose%20Dune%20de%20ton%20stock.]]" target="_blank" rel="noopener">[[stock.reserver|Réserver]]</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="{{root}}images/stock-inkliner.webp" width="600" height="560" alt="Eyeliner Ink Liner Black" loading="lazy"><img class="stock-deco stock-deco-il" src="{{root}}images/stock-deco-il.webp" width="362" height="150" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>[[stock.il.nom|Eyeliner Ink Liner]]</h3>
+            <p class="stock-desc">[[stock.il.desc|Feutre noir intense, fini mat, résiste à l'eau.]]</p>
+            <p class="stock-prix"><span class="stock-pastille">[[stock.il.prix|10,75 €]]</span> <span class="stock-prix2">[[stock.il.prix2|<s>21,50 €</s>]]</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=[[stock.il.wa|Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20l'eyeliner%20Ink%20Liner%20de%20ton%20stock.]]" target="_blank" rel="noopener">[[stock.reserver|Réserver]]</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="{{root}}images/stock-lumi.webp" width="600" height="560" alt="Gel nettoyant, tonique et sérum Lumi Radiance Dr. C. Tuna" loading="lazy"><img class="stock-deco stock-deco-lr" src="{{root}}images/stock-deco-lr.webp" width="232" height="142" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>[[stock.lr.nom|Routine éclat Lumi Radiance]]</h3>
+            <p class="stock-desc">[[stock.lr.desc|Gel nettoyant 15,50&nbsp;€, tonique 15,50&nbsp;€ (2&nbsp;dispo), sérum 30&nbsp;€. Pour un teint plus lumineux.]]</p>
+            <p class="stock-prix"><span class="stock-pastille">[[stock.lr.prix|<small>dès</small> 15,50 €]]</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=[[stock.lr.wa|Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20routine%20Lumi%20Radiance%20de%20ton%20stock.]]" target="_blank" rel="noopener">[[stock.reserver|Réserver]]</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="{{root}}images/stock-aqua.webp" width="600" height="560" alt="Crème contour des yeux Aqua Dr. C. Tuna" loading="lazy"><img class="stock-deco stock-deco-aq" src="{{root}}images/stock-deco-aq.webp" width="240" height="120" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>[[stock.aq.nom|Contour des yeux Aqua]]</h3>
+            <p class="stock-desc">[[stock.aq.desc|Crème très hydratante pour un regard reposé et lumineux.]]</p>
+            <p class="stock-prix"><span class="stock-pastille">[[stock.aq.prix|15,50 €]]</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=[[stock.aq.wa|Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20contour%20des%20yeux%20Aqua%20de%20ton%20stock.]]" target="_blank" rel="noopener">[[stock.reserver|Réserver]]</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="{{root}}images/stock-teatree.webp" width="600" height="560" alt="Baume crème Tea Tree Dr. C. Tuna" loading="lazy"><img class="stock-deco stock-deco-tt" src="{{root}}images/stock-deco-tt.webp" width="192" height="138" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>[[stock.tt.nom|Baume crème Tea Tree]]</h3>
+            <p class="stock-desc">[[stock.tt.desc|Nourrissant et purifiant, pour les peaux à imperfections.]]</p>
+            <p class="stock-prix"><span class="stock-pastille">[[stock.tt.prix|19 €]]</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=[[stock.tt.wa|Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20baume%20cr%C3%A8me%20Tea%20Tree%20de%20ton%20stock.]]" target="_blank" rel="noopener">[[stock.reserver|Réserver]]</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="{{root}}images/stock-b12.webp" width="600" height="560" alt="Vitamine B12 en spray Nutriplus" loading="lazy"><img class="stock-deco stock-deco-b12" src="{{root}}images/stock-deco-b12.webp" width="190" height="156" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>[[stock.b12.nom|Vitamine B12 en spray]]</h3>
+            <p class="stock-desc">[[stock.b12.desc|Goût fraise. La vitamine B12 contribue à réduire la fatigue.]]</p>
+            <p class="stock-prix"><span class="stock-pastille">[[stock.b12.prix|25 €]]</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=[[stock.b12.wa|Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20Vitamine%20B12%20en%20spray%20de%20ton%20stock.]]" target="_blank" rel="noopener">[[stock.reserver|Réserver]]</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="{{root}}images/stock-camg.webp" width="600" height="560" alt="Calcium, Magnésium et Collagène Nutriplus" loading="lazy"><img class="stock-deco stock-deco-cm" src="{{root}}images/stock-deco-cm.webp" width="260" height="120" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>[[stock.cm.nom|Calcium, Magnésium, Collagène]]</h3>
+            <p class="stock-desc">[[stock.cm.desc|30 comprimés. Le magnésium contribue à réduire la fatigue.]]</p>
+            <p class="stock-prix"><span class="stock-pastille">[[stock.cm.prix|20 €]]</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=[[stock.cm.wa|Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20Calcium%2C%20Magn%C3%A9sium%20et%20Collag%C3%A8ne%20de%20ton%20stock.]]" target="_blank" rel="noopener">[[stock.reserver|Réserver]]</a>
+          </article>
+      </div>
+      <p class="petit stock-note">[[stock.note|Vitamine B12 et Calcium, Magnésium, Collagène sont des compléments alimentaires : à utiliser dans le cadre d'une alimentation variée et équilibrée et d'un mode de vie sain.]]</p>
     </div>
   </section>
 

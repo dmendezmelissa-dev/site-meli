@@ -3302,5 +3302,189 @@
   "mq.boutique": {
     "fr": "Voir ma boutique",
     "es": "Ver mi tienda"
+  },
+  "stock.gl.prix2": {
+    "fr": "ou 9,90 € l'unité",
+    "es": "o 9,90 € cada uno"
+  },
+  "stock.gl.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20les%20baumes%20%C3%A0%20l%C3%A8vres%20Glowy%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20los%20b%C3%A1lsamos%20labiales%20Glowy%20de%20tu%20stock."
+  },
+  "stock.gl.nom": {
+    "fr": "Baumes à lèvres Glowy",
+    "es": "Bálsamos labiales Glowy"
+  },
+  "stock.gl.desc": {
+    "fr": "Aux peptides, fini glacé et lumineux. Vanilla, Toasted Cinnamon et Frosted Pink.",
+    "es": "Con péptidos, acabado glaseado y luminoso. Vanilla, Toasted Cinnamon y Frosted Pink."
+  },
+  "stock.gl.prix": {
+    "fr": "25 € <small>les trois</small>",
+    "es": "25 € <small>los tres</small>"
+  },
+  "stock.rd.prix2": {
+    "fr": "<s>32 €</s>",
+    "es": "<s>32 €</s>"
+  },
+  "stock.rd.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20palette%20Rose%20Dune%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20la%20paleta%20Rose%20Dune%20de%20tu%20stock."
+  },
+  "stock.rd.nom": {
+    "fr": "Palette Rose Dune",
+    "es": "Paleta Rose Dune"
+  },
+  "stock.rd.desc": {
+    "fr": "9 fards rosés et sablés, mats et nacrés, avec miroir.",
+    "es": "9 sombras rosadas y arena, mates y nacaradas, con espejo."
+  },
+  "stock.rd.prix": {
+    "fr": "16 €",
+    "es": "16 €"
+  },
+  "stock.il.prix2": {
+    "fr": "<s>21,50 €</s>",
+    "es": "<s>21,50 €</s>"
+  },
+  "stock.il.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20l'eyeliner%20Ink%20Liner%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20eyeliner%20Ink%20Liner%20de%20tu%20stock."
+  },
+  "stock.il.nom": {
+    "fr": "Eyeliner Ink Liner",
+    "es": "Eyeliner Ink Liner"
+  },
+  "stock.il.desc": {
+    "fr": "Feutre noir intense, fini mat, résiste à l'eau.",
+    "es": "Rotulador negro intenso, acabado mate, resistente al agua."
+  },
+  "stock.il.prix": {
+    "fr": "10,75 €",
+    "es": "10,75 €"
+  },
+  "stock.lr.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20routine%20Lumi%20Radiance%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20la%20rutina%20Lumi%20Radiance%20de%20tu%20stock."
+  },
+  "stock.lr.nom": {
+    "fr": "Routine éclat Lumi Radiance",
+    "es": "Rutina luminosidad Lumi Radiance"
+  },
+  "stock.lr.desc": {
+    "fr": "Gel nettoyant 15,50&nbsp;€, tonique 15,50&nbsp;€ (2&nbsp;dispo), sérum 30&nbsp;€. Pour un teint plus lumineux.",
+    "es": "Gel limpiador 15,50&nbsp;€, tónico 15,50&nbsp;€ (2&nbsp;disponibles), sérum 30&nbsp;€. Para un tono más luminoso."
+  },
+  "stock.lr.prix": {
+    "fr": "<small>dès</small> 15,50 €",
+    "es": "<small>desde</small> 15,50 €"
+  },
+  "stock.aq.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20contour%20des%20yeux%20Aqua%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20contorno%20de%20ojos%20Aqua%20de%20tu%20stock."
+  },
+  "stock.aq.nom": {
+    "fr": "Contour des yeux Aqua",
+    "es": "Contorno de ojos Aqua"
+  },
+  "stock.aq.desc": {
+    "fr": "Crème très hydratante pour un regard reposé et lumineux.",
+    "es": "Crema muy hidratante para una mirada descansada y luminosa."
+  },
+  "stock.aq.prix": {
+    "fr": "15,50 €",
+    "es": "15,50 €"
+  },
+  "stock.tt.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20baume%20cr%C3%A8me%20Tea%20Tree%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20b%C3%A1lsamo%20crema%20Tea%20Tree%20de%20tu%20stock."
+  },
+  "stock.tt.nom": {
+    "fr": "Baume crème Tea Tree",
+    "es": "Bálsamo crema Tea Tree"
+  },
+  "stock.tt.desc": {
+    "fr": "Nourrissant et purifiant, pour les peaux à imperfections.",
+    "es": "Nutritivo y purificante, para pieles con imperfecciones."
+  },
+  "stock.tt.prix": {
+    "fr": "19 €",
+    "es": "19 €"
+  },
+  "stock.b12.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20la%20Vitamine%20B12%20en%20spray%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20la%20Vitamina%20B12%20en%20spray%20de%20tu%20stock."
+  },
+  "stock.b12.nom": {
+    "fr": "Vitamine B12 en spray",
+    "es": "Vitamina B12 en spray"
+  },
+  "stock.b12.desc": {
+    "fr": "Goût fraise. La vitamine B12 contribue à réduire la fatigue.",
+    "es": "Sabor fresa. La vitamina B12 contribuye a disminuir el cansancio y la fatiga."
+  },
+  "stock.b12.prix": {
+    "fr": "25 €",
+    "es": "25 €"
+  },
+  "stock.cm.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20Calcium%2C%20Magn%C3%A9sium%20et%20Collag%C3%A8ne%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20Calcio%2C%20Magnesio%20y%20Col%C3%A1geno%20de%20tu%20stock."
+  },
+  "stock.cm.nom": {
+    "fr": "Calcium, Magnésium, Collagène",
+    "es": "Calcio, Magnesio, Colágeno"
+  },
+  "stock.cm.desc": {
+    "fr": "30 comprimés. Le magnésium contribue à réduire la fatigue.",
+    "es": "30 comprimidos. El magnesio contribuye a disminuir el cansancio y la fatiga."
+  },
+  "stock.cm.prix": {
+    "fr": "20 €",
+    "es": "20 €"
+  },
+  "stock.reserver": {
+    "fr": "Réserver",
+    "es": "Reservar"
+  },
+  "titre.stock": {
+    "fr": "En stock chez moi · Meli",
+    "es": "En stock conmigo · Meli"
+  },
+  "stock.surtitre": {
+    "fr": "Dispo tout de suite",
+    "es": "Disponible ya"
+  },
+  "stock.titre": {
+    "fr": "En stock <span class=\"kw\">chez moi</span>",
+    "es": "En stock <span class=\"kw\">conmigo</span>"
+  },
+  "stock.intro": {
+    "fr": "Pas besoin d'attendre la livraison : ces produits sont chez moi, je te les donne en main propre ou je te les envoie. Ce sont des pièces uniques, alors premier arrivé, premier servi !",
+    "es": "No hace falta esperar la entrega: estos productos están en mi casa, te los doy en mano o te los envío. Son piezas únicas, ¡así que el primero que llega se los lleva!"
+  },
+  "stock.note": {
+    "fr": "Vitamine B12 et Calcium, Magnésium, Collagène sont des compléments alimentaires : à utiliser dans le cadre d'une alimentation variée et équilibrée et d'un mode de vie sain.",
+    "es": "La Vitamina B12 y el Calcio, Magnesio, Colágeno son complementos alimenticios: deben utilizarse en el marco de una dieta variada y equilibrada y un estilo de vida saludable."
+  },
+  "stock.acc.titre": {
+    "fr": "En stock <span class=\"kw\">chez moi</span>",
+    "es": "En stock <span class=\"kw\">conmigo</span>"
+  },
+  "stock.acc.texte": {
+    "fr": "Pas besoin d'attendre la livraison : je te les donne en main propre ou je te les envoie.",
+    "es": "No hace falta esperar la entrega: te los doy en mano o te los envío."
+  },
+  "stock.acc.lien": {
+    "fr": "Voir mon stock",
+    "es": "Ver mi stock"
+  },
+  "univers.5.titre": {
+    "fr": "En stock chez moi",
+    "es": "En stock conmigo"
+  },
+  "univers.5.texte": {
+    "fr": "Des produits dispo tout de suite, sans attendre la livraison.",
+    "es": "Productos disponibles ya, sin esperar la entrega."
   }
 }

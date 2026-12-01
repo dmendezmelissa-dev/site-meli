@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="x-default" href="../index.html">
   <link rel="preload" href="../fonts/lora-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../fonts/quicksand-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=e655ccbe">
+  <link rel="stylesheet" href="../css/style.css?v=4a8b5b4e">
   <script>document.documentElement.classList.add("js");</script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="43b8bd1e-d7c6-4fc1-996d-8f5ff3d25c3b"></script>
 </head>
@@ -45,6 +45,7 @@
           <a href="#packs-maquillage">Maquillaje</a>
           <a href="#packs-cheveux">Cabello</a>
           <a href="#packs-visage">Cuidado facial</a>
+          <a href="#stock">En stock conmigo</a>
         </div></div>
       </div>
       <a href="#offres">Ofertas</a>
@@ -176,6 +177,21 @@
           <span><span data-fin="2026-12-13">Hasta el 13 de diciembre, tu maquillaje favorito está en promoción. Y durante todo diciembre, -30 % en los pintalabios.</span><span data-debut="2026-12-14" data-fin="2026-12-30">Durante todo diciembre, -30 % en los pintalabios.</span></span>
         </span>
         <span class="btn creme">Ver el maquillaje</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Accueil : stock disponible tout de suite (mène à #stock) -->
+  <section class="page stock-accueil" data-page="accueil">
+    <div class="wrap">
+      <a class="stock-bande reveal" href="#stock">
+        <span class="stock-bande-txt">
+          <span class="eyebrow">Disponible ya</span>
+          <b>En stock <span class="kw">conmigo</span></b>
+          <span>No hace falta esperar la entrega: te los doy en mano o te los envío.</span>
+        </span>
+        <span class="stock-bande-photos" aria-hidden="true"><img src="../images/stock-glowy.webp?v=056a368f" width="600" height="560" alt="" loading="lazy"><img src="../images/stock-rosedune.webp?v=1b53a500" width="600" height="560" alt="" loading="lazy"><img src="../images/stock-lumi.webp?v=86ac6fd9" width="600" height="560" alt="" loading="lazy"></span>
+        <span class="btn plein">Ver mi stock</span>
       </a>
     </div>
   </section>
@@ -409,6 +425,7 @@
           <a class="raccourci reveal" href="#packs-maquillage"><span class="num">02</span><b>Maquillaje</b><span>Mi kit para las fiestas, mis bálsamos labiales, y otros muy pronto.</span><i>Descubrir</i></a>
           <a class="raccourci reveal" href="#packs-cheveux"><span class="num">03</span><b>Cabello</b><span>Mis rutinas para un cabello reparado y más fuerte.</span><i>Descubrir</i></a>
           <a class="raccourci reveal" href="#packs-visage"><span class="num">04</span><b>Cuidado facial</b><span>El pequeño test para encontrar la rutina de tu piel.</span><i>Descubrir</i></a>
+          <a class="raccourci raccourci-stock reveal" href="#stock"><span class="num">05</span><b>En stock conmigo</b><span>Productos disponibles ya, sin esperar la entrega.</span><i>Descubrir</i></a>
         </div>
       </div>
 
@@ -1117,6 +1134,77 @@
           <p class="petit">A veces tengo algunos productos en stock: escríbeme para comprobarlo.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- En stock chez moi : produits disponibles tout de suite. Pour retirer un produit vendu, supprimer son <article>. -->
+  <section class="page stock" data-page="stock" data-titre="En stock conmigo · Meli">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow">Disponible ya</p>
+        <h2>En stock <span class="kw">conmigo</span></h2>
+        <div class="rule"></div>
+        <p class="intro">No hace falta esperar la entrega: estos productos están en mi casa, te los doy en mano o te los envío. Son piezas únicas, ¡así que el primero que llega se los lleva!</p>
+      </div>
+      <div class="stock-grille">
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="../images/stock-glowy.webp?v=056a368f" width="600" height="560" alt="Glowy Peptide Lip Balm Vanilla, Toasted Cinnamon, Frosted Pink" loading="lazy"><img class="stock-deco stock-deco-gl" src="../images/stock-deco-gl.webp?v=4070d490" width="178" height="134" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>Bálsamos labiales Glowy</h3>
+            <p class="stock-desc">Con péptidos, acabado glaseado y luminoso. Vanilla, Toasted Cinnamon y Frosted Pink.</p>
+            <p class="stock-prix"><span class="stock-pastille">25 € <small>los tres</small></span> <span class="stock-prix2">o 9,90 € cada uno</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20los%20b%C3%A1lsamos%20labiales%20Glowy%20de%20tu%20stock." target="_blank" rel="noopener">Reservar</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="../images/stock-rosedune.webp?v=1b53a500" width="600" height="560" alt="Palette Oasis Rose Dune" loading="lazy"><img class="stock-deco stock-deco-rd" src="../images/stock-deco-rd.webp?v=4fd593d7" width="232" height="146" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>Paleta Rose Dune</h3>
+            <p class="stock-desc">9 sombras rosadas y arena, mates y nacaradas, con espejo.</p>
+            <p class="stock-prix"><span class="stock-pastille">16 €</span> <span class="stock-prix2"><s>32 €</s></span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20la%20paleta%20Rose%20Dune%20de%20tu%20stock." target="_blank" rel="noopener">Reservar</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="../images/stock-inkliner.webp?v=4437ee0b" width="600" height="560" alt="Eyeliner Ink Liner Black" loading="lazy"><img class="stock-deco stock-deco-il" src="../images/stock-deco-il.webp?v=3e9ab258" width="362" height="150" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>Eyeliner Ink Liner</h3>
+            <p class="stock-desc">Rotulador negro intenso, acabado mate, resistente al agua.</p>
+            <p class="stock-prix"><span class="stock-pastille">10,75 €</span> <span class="stock-prix2"><s>21,50 €</s></span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20eyeliner%20Ink%20Liner%20de%20tu%20stock." target="_blank" rel="noopener">Reservar</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="../images/stock-lumi.webp?v=86ac6fd9" width="600" height="560" alt="Gel nettoyant, tonique et sérum Lumi Radiance Dr. C. Tuna" loading="lazy"><img class="stock-deco stock-deco-lr" src="../images/stock-deco-lr.webp?v=63e16f43" width="232" height="142" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>Rutina luminosidad Lumi Radiance</h3>
+            <p class="stock-desc">Gel limpiador 15,50&nbsp;€, tónico 15,50&nbsp;€ (2&nbsp;disponibles), sérum 30&nbsp;€. Para un tono más luminoso.</p>
+            <p class="stock-prix"><span class="stock-pastille"><small>desde</small> 15,50 €</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20la%20rutina%20Lumi%20Radiance%20de%20tu%20stock." target="_blank" rel="noopener">Reservar</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="../images/stock-aqua.webp?v=66f36986" width="600" height="560" alt="Crème contour des yeux Aqua Dr. C. Tuna" loading="lazy"><img class="stock-deco stock-deco-aq" src="../images/stock-deco-aq.webp?v=1e38448e" width="240" height="120" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>Contorno de ojos Aqua</h3>
+            <p class="stock-desc">Crema muy hidratante para una mirada descansada y luminosa.</p>
+            <p class="stock-prix"><span class="stock-pastille">15,50 €</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20contorno%20de%20ojos%20Aqua%20de%20tu%20stock." target="_blank" rel="noopener">Reservar</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="../images/stock-teatree.webp?v=3826166d" width="600" height="560" alt="Baume crème Tea Tree Dr. C. Tuna" loading="lazy"><img class="stock-deco stock-deco-tt" src="../images/stock-deco-tt.webp?v=745e3745" width="192" height="138" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>Bálsamo crema Tea Tree</h3>
+            <p class="stock-desc">Nutritivo y purificante, para pieles con imperfecciones.</p>
+            <p class="stock-prix"><span class="stock-pastille">19 €</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20b%C3%A1lsamo%20crema%20Tea%20Tree%20de%20tu%20stock." target="_blank" rel="noopener">Reservar</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="../images/stock-b12.webp?v=89abe34b" width="600" height="560" alt="Vitamine B12 en spray Nutriplus" loading="lazy"><img class="stock-deco stock-deco-b12" src="../images/stock-deco-b12.webp?v=681b7cda" width="190" height="156" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>Vitamina B12 en spray</h3>
+            <p class="stock-desc">Sabor fresa. La vitamina B12 contribuye a disminuir el cansancio y la fatiga.</p>
+            <p class="stock-prix"><span class="stock-pastille">25 €</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20la%20Vitamina%20B12%20en%20spray%20de%20tu%20stock." target="_blank" rel="noopener">Reservar</a>
+          </article>
+          <article class="stock-carte reveal">
+            <div class="stock-visuel"><img class="stock-produit" src="../images/stock-camg.webp?v=1dbeb3b7" width="600" height="560" alt="Calcium, Magnésium et Collagène Nutriplus" loading="lazy"><img class="stock-deco stock-deco-cm" src="../images/stock-deco-cm.webp?v=33e3688b" width="260" height="120" alt="" aria-hidden="true" loading="lazy"></div>
+            <h3>Calcio, Magnesio, Colágeno</h3>
+            <p class="stock-desc">30 comprimidos. El magnesio contribuye a disminuir el cansancio y la fatiga.</p>
+            <p class="stock-prix"><span class="stock-pastille">20 €</span></p>
+            <a class="btn plein btn-mini stock-btn" href="https://wa.me/33698915881?text=%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20Calcio%2C%20Magnesio%20y%20Col%C3%A1geno%20de%20tu%20stock." target="_blank" rel="noopener">Reservar</a>
+          </article>
+      </div>
+      <p class="petit stock-note">La Vitamina B12 y el Calcio, Magnesio, Colágeno son complementos alimenticios: deben utilizarse en el marco de una dieta variada y equilibrada y un estilo de vida saludable.</p>
     </div>
   </section>
 
@@ -2214,7 +2302,7 @@
       if (parcours.length >= 2) { history.back(); return; }
       var nom = location.hash.replace('#', '');
       remplace = true;
-      location.replace('#' + (nom.indexOf('kit-') === 0 ? 'offres-kits' : nom.indexOf('offres-') === 0 ? 'offres' : (nom.indexOf('equipe-') === 0 ? 'equipe' : (nom.indexOf('pack') === 0 && nom !== 'packs' ? (document.querySelector('a.kit-carte[href="#' + nom + '"]') ? 'packs-' + document.querySelector('a.kit-carte[href="#' + nom + '"]').closest('.groupe').dataset.cat : 'packs') : 'accueil'))));
+      location.replace('#' + (nom === 'stock' ? 'packs' : nom.indexOf('kit-') === 0 ? 'offres-kits' : nom.indexOf('offres-') === 0 ? 'offres' : (nom.indexOf('equipe-') === 0 ? 'equipe' : (nom.indexOf('pack') === 0 && nom !== 'packs' ? (document.querySelector('a.kit-carte[href="#' + nom + '"]') ? 'packs-' + document.querySelector('a.kit-carte[href="#' + nom + '"]').closest('.groupe').dataset.cat : 'packs') : 'accueil'))));
     });
 
     function afficher() {
@@ -2235,7 +2323,7 @@
         if (ok && p.dataset.titre) titre = p.dataset.titre;
       });
       document.body.dataset.page = nom;
-      var rubrique = (nom.indexOf('offres-') === 0 || nom.indexOf('kit-') === 0) ? 'offres' : (nom.indexOf('equipe') === 0 ? 'equipe' : (nom.indexOf('pack-') === 0 ? 'packs' : nom));
+      var rubrique = (nom.indexOf('offres-') === 0 || nom.indexOf('kit-') === 0) ? 'offres' : (nom.indexOf('equipe') === 0 ? 'equipe' : (nom.indexOf('pack-') === 0 || nom === 'stock' ? 'packs' : nom));
       document.querySelectorAll('.onglets-equipe a').forEach(function (a) {
         var ok = a.getAttribute('href') === '#' + nom;
         a.classList.toggle('actif', ok);
