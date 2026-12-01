@@ -3214,5 +3214,13 @@
   "prix.v.882": {
     "fr": "8,82 €",
     "en": "€8.82"
+  },
+  "kit.gl.tag": {
+    "fr": "2 produits",
+    "en": "2 products"
+  },
+  "kit.gl.prix_fi": {
+    "fr": "23,45 €",
+    "en": "€23.45"
   }
 }
