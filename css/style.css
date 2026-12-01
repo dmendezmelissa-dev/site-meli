@@ -1246,8 +1246,9 @@ h1, h2, .encart-titre { text-wrap: balance; }
 .promo-chiffre { color: #3F2608; text-shadow: 0 1px 0 rgba(255, 245, 210, .7); }
 .promo-txt b { color: #3F2608; }
 .promo-txt > span:last-child { color: #5A3D17; }
-.promo-txt .tag-promo { background: #3F2608; color: #F6E2B0; }
-.promo-bande .btn { background: #3F2608; color: #FBF1DC; border-color: #3F2608; }
+.promo-txt .tag-promo { background: #7A1027; color: #FFF1E6; }
+.promo-bande .btn { background: #7A1027; color: #FFF6EC; border-color: #7A1027; font-weight: 500; letter-spacing: .02em; }
+@media (hover: hover) { .promo-bande:hover .btn { background: #651021; border-color: #651021; } }
 
 /* Bouton « Ma boutique » toujours visible dans la barre du haut */
 .btn-boutique { order: 3; display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px 8px; border-radius: 999px; background: #57624B; color: #fff; font-weight: 700; font-size: 14px; line-height: 1.2; text-decoration: none; white-space: nowrap; transition: background .2s; }
@@ -1308,3 +1309,7 @@ h1, h2, .encart-titre { text-wrap: balance; }
 .note-etoile { margin: 10px 0 18px; text-align: left; }
 
 .kit-visuel-pi-seul { width: min(260px, 70%); border-radius: 130px 130px 18px 18px; background: #fff; box-shadow: 0 14px 30px rgba(70, 90, 60, .18); }
+
+/* Promo maquillage des fêtes dans la catégorie Maquillage */
+.promo-maquillage { margin: 6px 0 30px; }
+.promo-maquillage .promo-txt b { font-size: 21px; }

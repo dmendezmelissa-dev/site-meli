@@ -3278,5 +3278,29 @@
   "pack.mg.total_note": {
     "fr": "Le total est calculé avec le Recharge et l'Aloe Glow mangue. Avec le Pre-Workout à la place du Recharge, il baisse de 16,00 €.",
     "es": "El total se calcula con el Recharge y el Aloe Glow de mango. Con el Pre-Workout en lugar del Recharge, baja 16,00 €."
+  },
+  "mq.tag": {
+    "fr": "Spécial fêtes",
+    "es": "Especial fiestas"
+  },
+  "mq.titre": {
+    "fr": "Ton maquillage de fête à prix irrésistibles !",
+    "es": "¡Tu maquillaje de fiesta a precios irresistibles!"
+  },
+  "mq.texte1": {
+    "fr": "Jusqu'au 13 décembre, ton maquillage préféré est en promo. Et tout le mois de décembre, -30 % sur les rouges à lèvres.",
+    "es": "Hasta el 13 de diciembre, tu maquillaje favorito está en promoción. Y durante todo diciembre, -30 % en los pintalabios."
+  },
+  "mq.texte2": {
+    "fr": "Tout le mois de décembre, -30 % sur les rouges à lèvres.",
+    "es": "Durante todo diciembre, -30 % en los pintalabios."
+  },
+  "mq.lien": {
+    "fr": "Voir le maquillage",
+    "es": "Ver el maquillaje"
+  },
+  "mq.boutique": {
+    "fr": "Voir ma boutique",
+    "es": "Ver mi tienda"
   }
 }
