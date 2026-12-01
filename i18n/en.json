@@ -1456,8 +1456,8 @@
     "en": "Your basket opens already filled in my online shop: just confirm, and it's delivered to your home."
   },
   "kit.sa.prix": {
-    "fr": "36,00 €",
-    "en": "€36.00"
+    "fr": "30,00 €",
+    "en": "€30.00"
   },
   "kit.livraison": {
     "fr": "+ 7,50 € de livraison",
@@ -1784,16 +1784,16 @@
     "en": "I sometimes have some products in stock: message me to check."
   },
   "pack.mg.prix": {
-    "fr": "158,50 €",
-    "en": "€158.50"
+    "fr": "149,50 €",
+    "en": "€149.50"
   },
   "pack.mg.prix_fi": {
-    "fr": "110,95 €",
-    "en": "€110.95"
+    "fr": "104,65 €",
+    "en": "€104.65"
   },
   "pack.mg.eco": {
-    "fr": "Tu économises 47,55 €",
-    "en": "You save €47.55"
+    "fr": "Tu économises 44,85 €",
+    "en": "You save €44.85"
   },
   "pack.mg.opt_fi": {
     "fr": "38,50 € inscrite",
@@ -2048,8 +2048,8 @@
     "en": "Hi%20Meli!%20I%20have%20a%20question%20about%20the%20chocolate%20collagen."
   },
   "pack.mg.livraison": {
-    "fr": "Livraison offerte : au prix boutique, ce pack dépasse 125 €. Si tu es inscrite (110,95 €), + 7,50 € de livraison.",
-    "en": "Free delivery: at the shop price, this pack is over €125. If you're registered (€110.95), + €7.50 delivery."
+    "fr": "Livraison offerte : au prix boutique, ce pack dépasse 125 €. Si tu es inscrite (104,65 €), + 7,50 € de livraison.",
+    "en": "Free delivery: at the shop price, this pack is over €125. If you're registered (€104.65), + €7.50 delivery."
   },
   "titre.kit_mo": {
     "fr": "Kit Moringa · Meli",
@@ -2156,8 +2156,8 @@
     "en": "A creamy vanilla balm that melts on the lips: it moisturises, softens and gives a lovely natural shine, without feeling sticky. With peptides, shea butter, squalane and vitamin E."
   },
   "kit.va.prix": {
-    "fr": "32,90 €",
-    "en": "€32.90"
+    "fr": "22,95 €",
+    "en": "€22.95"
   },
   "kit.va.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Vanille%20en%20pochette%20cadeau.",
@@ -2248,8 +2248,8 @@
     "en": "A soap with massaging nodules for the shower, with fine apricot kernel particles that gently exfoliate. Mint, camphor and menthol for a fresh, energising feel, and a lightly spicy note of paprika."
   },
   "kit.pa.prix": {
-    "fr": "20,00 €",
-    "en": "€20.00"
+    "fr": "14,00 €",
+    "en": "€14.00"
   },
   "kit.pa.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Paprika%20en%20pochette%20cadeau.",
@@ -2288,8 +2288,8 @@
     "en": "With horse chestnut, arnica, mint and menthol: a cooling gel that brings a feeling of lightness, ideal for heavy legs after a long day on your feet or after sport. Rosemary and jojoba oil moisturise and nourish the skin."
   },
   "kit.ge.prix": {
-    "fr": "22,00 €",
-    "en": "€22.00"
+    "fr": "18,70 €",
+    "en": "€18.70"
   },
   "kit.ge.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Gels%20de%20massage%20en%20pochette%20cadeau.",
@@ -2848,12 +2848,12 @@
     "en": "Reviving"
   },
   "pack.rv.prix": {
-    "fr": "50,85 €",
-    "en": "€50.85"
+    "fr": "35,59 €",
+    "en": "€35.59"
   },
   "pack.rv.prix_fi": {
-    "fr": "35,60 €",
-    "en": "€35.60"
+    "fr": "24,91 €",
+    "en": "€24.91"
   },
   "titre.pack_rv": {
     "fr": "Reviving · Meli",
@@ -2892,12 +2892,12 @@
     "en": "€13.30"
   },
   "pack.rv.eco": {
-    "fr": "Tu économises 15,25 €",
-    "en": "You save €15.25"
+    "fr": "Tu économises 10,68 €",
+    "en": "You save €10.68"
   },
   "pack.rv.separes": {
-    "fr": "Achetés un par un, les trois produits font 56,50 € : en set, tu gagnes déjà 5,65 €.",
-    "en": "Bought one by one, the three products come to €56.50: as a set, you already save €5.65."
+    "fr": "Achetés un par un, les trois produits font 49,75 € : en set, tu gagnes déjà 14,16 €.",
+    "en": "Bought one by one, the three products come to €49.75: as a set, you already save €14.16."
   },
   "pack.rv.wa": {
     "fr": "Bonjour%20Meli%20!%20J'ai%20une%20question%20sur%20le%20pack%20Reviving.",
@@ -3222,5 +3222,61 @@
   "kit.gl.prix_fi": {
     "fr": "15,75 €",
     "en": "€15.75"
+  },
+  "prix.v.1103": {
+    "fr": "11,03 €",
+    "en": "€11.03"
+  },
+  "kits.promo2": {
+    "fr": "En ce moment, il y a plein de promos sur ma boutique en ligne ! Les prix affichés ici sont les prix du jour, promos comprises.",
+    "en": "Right now there are lots of deals in my online shop! The prices shown here are today's prices, deals included."
+  },
+  "titre.kit_pi2": {
+    "fr": "Crème mains Pistache · Meli",
+    "en": "Pistachio hand cream · Meli"
+  },
+  "kit.pi.nom2": {
+    "fr": "Crème mains Pistache",
+    "en": "Pistachio hand cream"
+  },
+  "kit.pi.desc2": {
+    "fr": "Une petite douceur à glisser sous le sapin : une crème pour les mains au parfum gourmand de macaron à la pistache, qui laisse les mains douces et nourries.",
+    "en": "A little treat to tuck under the tree: a hand cream with a gourmand pistachio macaron scent that leaves hands soft and nourished."
+  },
+  "kit.pi.prix2": {
+    "fr": "6,00 €",
+    "en": "€6.00"
+  },
+  "kit.pi.wa2": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20la%20cr%C3%A8me%20mains%20Pistache%20en%20pochette%20cadeau.",
+    "en": "Hi%20Meli!%20I'd%20like%20the%20Pistachio%20hand%20cream%20in%20a%20gift%20pouch."
+  },
+  "kit.pi.maison_texte": {
+    "fr": "Elle s'ouvre dans ma boutique en ligne : tu l'ajoutes au panier, et tu la reçois chez toi.",
+    "en": "It opens in my online shop: add it to your basket and get it delivered to you."
+  },
+  "pack.mg.tag_sans_sport": {
+    "fr": "Jours sans sport",
+    "en": "Non-training days"
+  },
+  "pack.mg.tag_sport": {
+    "fr": "Jours de sport",
+    "en": "Training days"
+  },
+  "pack.mg.pw.nom": {
+    "fr": "Pre-Workout",
+    "en": "Pre-Workout"
+  },
+  "pack.mg.pw.desc": {
+    "fr": "Les jours où je m'entraîne, il remplace le Recharge : soit l'un, soit l'autre, selon ta journée. Boisson saveur Tropical Mix à la citrulline, à la bêta-alanine, à la taurine et à la caféine, à boire 20 à 30 minutes avant la séance. Contient de la caféine : déconseillé pendant la grossesse et l'allaitement.",
+    "en": "On the days I train, it replaces Recharge: one or the other, depending on your day. A Tropical Mix drink with citrulline, beta-alanine, taurine and caffeine, to drink 20 to 30 minutes before your workout. Contains caffeine: not recommended during pregnancy or breastfeeding."
+  },
+  "prix.v.1680": {
+    "fr": "16,80 €",
+    "en": "€16.80"
+  },
+  "pack.mg.total_note": {
+    "fr": "Le total est calculé avec le Recharge et l'Aloe Glow mangue. Avec le Pre-Workout à la place du Recharge, il baisse de 16,00 €.",
+    "en": "The total is calculated with Recharge and the mango Aloe Glow. With Pre-Workout instead of Recharge, it goes down by €16.00."
   }
 }

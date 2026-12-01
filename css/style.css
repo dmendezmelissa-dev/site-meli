@@ -1306,3 +1306,5 @@ h1, h2, .encart-titre { text-wrap: balance; }
 /* Petite étoile de renvoi (autres palettes) */
 .etoile { color: var(--terra); font-weight: 700; margin-left: 1px; }
 .note-etoile { margin: 10px 0 18px; text-align: left; }
+
+.kit-visuel-pi-seul { width: min(260px, 70%); border-radius: 130px 130px 18px 18px; background: #fff; box-shadow: 0 14px 30px rgba(70, 90, 60, .18); }
