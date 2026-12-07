@@ -1456,8 +1456,8 @@
     "es": "Tu cesta se abre ya llena en mi tienda en línea: confirmas y lo recibes en casa."
   },
   "kit.sa.prix": {
-    "fr": "30,00 €",
-    "es": "30,00 €"
+    "fr": "36,00 €",
+    "es": "36,00 €"
   },
   "kit.livraison": {
     "fr": "+ 7,50 € de livraison",
@@ -1784,16 +1784,16 @@
     "es": "A veces tengo algunos productos en stock: escríbeme para comprobarlo."
   },
   "pack.mg.prix": {
-    "fr": "149,50 €",
-    "es": "149,50 €"
+    "fr": "158,50 €",
+    "es": "158,50 €"
   },
   "pack.mg.prix_fi": {
-    "fr": "104,65 €",
-    "es": "104,65 €"
+    "fr": "110,95 €",
+    "es": "110,95 €"
   },
   "pack.mg.eco": {
-    "fr": "Tu économises 44,85 €",
-    "es": "Ahorras 44,85 €"
+    "fr": "Tu économises 47,55 €",
+    "es": "Ahorras 47,55 €"
   },
   "pack.mg.opt_fi": {
     "fr": "38,50 € inscrite",
@@ -2048,8 +2048,8 @@
     "es": "%C2%A1Hola%20Meli!%20Tengo%20una%20pregunta%20sobre%20el%20col%C3%A1geno%20de%20chocolate."
   },
   "pack.mg.livraison": {
-    "fr": "Livraison offerte : au prix boutique, ce pack dépasse 125 €. Si tu es inscrite (104,65 €), + 7,50 € de livraison.",
-    "es": "Envío gratis: al precio de tienda, este pack supera los 125 €. Si estás inscrita (104,65 €), + 7,50 € de envío."
+    "fr": "Livraison offerte : au prix boutique, ce pack dépasse 125 €. Si tu es inscrite (110,95 €), + 7,50 € de livraison.",
+    "es": "Envío gratis: al precio de tienda, este pack supera los 125 €. Si estás inscrita (110,95 €), + 7,50 € de envío."
   },
   "titre.kit_mo": {
     "fr": "Kit Moringa · Meli",
@@ -2156,8 +2156,8 @@
     "es": "Un bálsamo cremoso de vainilla que se funde en los labios: los hidrata, los suaviza y les da un bonito brillo natural, sin efecto pegajoso. Con péptidos, manteca de karité, escualano y vitamina E."
   },
   "kit.va.prix": {
-    "fr": "22,95 €",
-    "es": "22,95 €"
+    "fr": "21,00 €",
+    "es": "21,00 €"
   },
   "kit.va.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Vanille%20en%20pochette%20cadeau.",
@@ -2248,8 +2248,8 @@
     "es": "Un jabón con relieves para masajear en la ducha, con finas partículas de hueso de albaricoque que exfolian con suavidad. Menta, alcanfor y mentol para un efecto fresco y energizante, y una nota de pimentón ligeramente especiada."
   },
   "kit.pa.prix": {
-    "fr": "14,00 €",
-    "es": "14,00 €"
+    "fr": "20,00 €",
+    "es": "20,00 €"
   },
   "kit.pa.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Paprika%20en%20pochette%20cadeau.",
@@ -2288,8 +2288,8 @@
     "es": "Con castaño de Indias, árnica, menta y mentol: un gel fresco que aporta una sensación de ligereza, ideal para las piernas cansadas después de un largo día de pie o después del deporte. El romero y el aceite de jojoba hidratan y nutren la piel."
   },
   "kit.ge.prix": {
-    "fr": "18,70 €",
-    "es": "18,70 €"
+    "fr": "22,00 €",
+    "es": "22,00 €"
   },
   "kit.ge.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Gels%20de%20massage%20en%20pochette%20cadeau.",
@@ -2848,12 +2848,12 @@
     "es": "Reviving"
   },
   "pack.rv.prix": {
-    "fr": "35,59 €",
-    "es": "35,59 €"
+    "fr": "50,85 €",
+    "es": "50,85 €"
   },
   "pack.rv.prix_fi": {
-    "fr": "24,91 €",
-    "es": "24,91 €"
+    "fr": "35,60 €",
+    "es": "35,60 €"
   },
   "titre.pack_rv": {
     "fr": "Reviving · Meli",
@@ -2892,12 +2892,12 @@
     "es": "13,30 €"
   },
   "pack.rv.eco": {
-    "fr": "Tu économises 10,68 €",
-    "es": "Ahorras 10,68 €"
+    "fr": "Tu économises 15,25 €",
+    "es": "Ahorras 15,25 €"
   },
   "pack.rv.separes": {
-    "fr": "Achetés un par un, les trois produits font 49,75 € : en set, tu gagnes déjà 14,16 €.",
-    "es": "Por separado, los tres productos cuestan 49,75 €: en set, ya ahorras 14,16 €."
+    "fr": "Achetés un par un, les trois produits font 56,50 € : en set, tu gagnes déjà 5,65 €.",
+    "es": "Por separado, los tres productos cuestan 56,50 €: en set, ya ahorras 5,65 €."
   },
   "pack.rv.wa": {
     "fr": "Bonjour%20Meli%20!%20J'ai%20une%20question%20sur%20le%20pack%20Reviving.",
@@ -3276,8 +3276,8 @@
     "es": "16,80 €"
   },
   "pack.mg.total_note": {
-    "fr": "Le total est calculé avec le Recharge et l'Aloe Glow mangue. Avec le Pre-Workout à la place du Recharge, il baisse de 16,00 €.",
-    "es": "El total se calcula con el Recharge y el Aloe Glow de mango. Con el Pre-Workout en lugar del Recharge, baja 16,00 €."
+    "fr": "Le total est calculé avec le Recharge et l'Aloe Glow mangue. Le Pre-Workout est au même prix que le Recharge : avec lui à la place, le total ne change pas.",
+    "es": "El total se calcula con el Recharge y el Aloe Glow de mango. El Pre-Workout cuesta lo mismo que el Recharge: con él en su lugar, el total no cambia."
   },
   "mq.tag": {
     "fr": "Spécial fêtes",

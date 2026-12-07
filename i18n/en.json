@@ -1456,8 +1456,8 @@
     "en": "Your basket opens already filled in my online shop: just confirm, and it's delivered to your home."
   },
   "kit.sa.prix": {
-    "fr": "30,00 €",
-    "en": "€30.00"
+    "fr": "36,00 €",
+    "en": "€36.00"
   },
   "kit.livraison": {
     "fr": "+ 7,50 € de livraison",
@@ -1784,16 +1784,16 @@
     "en": "I sometimes have some products in stock: message me to check."
   },
   "pack.mg.prix": {
-    "fr": "149,50 €",
-    "en": "€149.50"
+    "fr": "158,50 €",
+    "en": "€158.50"
   },
   "pack.mg.prix_fi": {
-    "fr": "104,65 €",
-    "en": "€104.65"
+    "fr": "110,95 €",
+    "en": "€110.95"
   },
   "pack.mg.eco": {
-    "fr": "Tu économises 44,85 €",
-    "en": "You save €44.85"
+    "fr": "Tu économises 47,55 €",
+    "en": "You save €47.55"
   },
   "pack.mg.opt_fi": {
     "fr": "38,50 € inscrite",
@@ -2048,8 +2048,8 @@
     "en": "Hi%20Meli!%20I%20have%20a%20question%20about%20the%20chocolate%20collagen."
   },
   "pack.mg.livraison": {
-    "fr": "Livraison offerte : au prix boutique, ce pack dépasse 125 €. Si tu es inscrite (104,65 €), + 7,50 € de livraison.",
-    "en": "Free delivery: at the shop price, this pack is over €125. If you're registered (€104.65), + €7.50 delivery."
+    "fr": "Livraison offerte : au prix boutique, ce pack dépasse 125 €. Si tu es inscrite (110,95 €), + 7,50 € de livraison.",
+    "en": "Free delivery: at the shop price, this pack is over €125. If you're registered (€110.95), + €7.50 delivery."
   },
   "titre.kit_mo": {
     "fr": "Kit Moringa · Meli",
@@ -2156,8 +2156,8 @@
     "en": "A creamy vanilla balm that melts on the lips: it moisturises, softens and gives a lovely natural shine, without feeling sticky. With peptides, shea butter, squalane and vitamin E."
   },
   "kit.va.prix": {
-    "fr": "22,95 €",
-    "en": "€22.95"
+    "fr": "21,00 €",
+    "en": "€21.00"
   },
   "kit.va.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Vanille%20en%20pochette%20cadeau.",
@@ -2248,8 +2248,8 @@
     "en": "A soap with massaging nodules for the shower, with fine apricot kernel particles that gently exfoliate. Mint, camphor and menthol for a fresh, energising feel, and a lightly spicy note of paprika."
   },
   "kit.pa.prix": {
-    "fr": "14,00 €",
-    "en": "€14.00"
+    "fr": "20,00 €",
+    "en": "€20.00"
   },
   "kit.pa.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Paprika%20en%20pochette%20cadeau.",
@@ -2288,8 +2288,8 @@
     "en": "With horse chestnut, arnica, mint and menthol: a cooling gel that brings a feeling of lightness, ideal for heavy legs after a long day on your feet or after sport. Rosemary and jojoba oil moisturise and nourish the skin."
   },
   "kit.ge.prix": {
-    "fr": "18,70 €",
-    "en": "€18.70"
+    "fr": "22,00 €",
+    "en": "€22.00"
   },
   "kit.ge.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Gels%20de%20massage%20en%20pochette%20cadeau.",
@@ -2848,12 +2848,12 @@
     "en": "Reviving"
   },
   "pack.rv.prix": {
-    "fr": "35,59 €",
-    "en": "€35.59"
+    "fr": "50,85 €",
+    "en": "€50.85"
   },
   "pack.rv.prix_fi": {
-    "fr": "24,91 €",
-    "en": "€24.91"
+    "fr": "35,60 €",
+    "en": "€35.60"
   },
   "titre.pack_rv": {
     "fr": "Reviving · Meli",
@@ -2892,12 +2892,12 @@
     "en": "€13.30"
   },
   "pack.rv.eco": {
-    "fr": "Tu économises 10,68 €",
-    "en": "You save €10.68"
+    "fr": "Tu économises 15,25 €",
+    "en": "You save €15.25"
   },
   "pack.rv.separes": {
-    "fr": "Achetés un par un, les trois produits font 49,75 € : en set, tu gagnes déjà 14,16 €.",
-    "en": "Bought one by one, the three products come to €49.75: as a set, you already save €14.16."
+    "fr": "Achetés un par un, les trois produits font 56,50 € : en set, tu gagnes déjà 5,65 €.",
+    "en": "Bought one by one, the three products come to €56.50: as a set, you already save €5.65."
   },
   "pack.rv.wa": {
     "fr": "Bonjour%20Meli%20!%20J'ai%20une%20question%20sur%20le%20pack%20Reviving.",
@@ -3276,8 +3276,8 @@
     "en": "€16.80"
   },
   "pack.mg.total_note": {
-    "fr": "Le total est calculé avec le Recharge et l'Aloe Glow mangue. Avec le Pre-Workout à la place du Recharge, il baisse de 16,00 €.",
-    "en": "The total is calculated with Recharge and the mango Aloe Glow. With Pre-Workout instead of Recharge, it goes down by €16.00."
+    "fr": "Le total est calculé avec le Recharge et l'Aloe Glow mangue. Le Pre-Workout est au même prix que le Recharge : avec lui à la place, le total ne change pas.",
+    "en": "The total is calculated with Recharge and the mango Aloe Glow. Pre-Workout costs the same as Recharge: with it instead, the total stays the same."
   },
   "mq.tag": {
     "fr": "Spécial fêtes",
