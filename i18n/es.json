@@ -3502,5 +3502,269 @@
   "footer.prix": {
     "fr": "Prix indicatifs, mis à jour régulièrement. Promos valables dans la limite des stocks et jusqu'à leur date de fin. Le prix qui fait foi est celui de la boutique Farmasi au moment de la commande.",
     "es": "Precios orientativos, actualizados con regularidad. Promociones válidas hasta agotar existencias y hasta su fecha de fin. El precio válido es el de la tienda Farmasi en el momento del pedido."
+  },
+  "hm.apres.nom": {
+    "fr": "Baume après-rasage",
+    "es": "Bálsamo para después del afeitado"
+  },
+  "hm.apres.desc": {
+    "fr": "À l'allantoïne et à la vitamine E, il apaise et hydrate la peau après le rasage, avec une touche fraîche de menthol.",
+    "es": "Con alantoína y vitamina E, calma e hidrata la piel después del afeitado, con un toque fresco de mentol."
+  },
+  "prix.h.apres": {
+    "fr": "8,50 €",
+    "es": "8,50 €"
+  },
+  "prix.h.apres.fi": {
+    "fr": "5,95 €",
+    "es": "5,95 €"
+  },
+  "hm.douche.nom": {
+    "fr": "Shampooing et gel douche 2 en 1",
+    "es": "Champú y gel de ducha 2 en 1"
+  },
+  "hm.douche.desc": {
+    "fr": "Un seul flacon pour les cheveux et le corps, au parfum d'agrumes et de bois de cèdre. 360 ml.",
+    "es": "Un solo frasco para el pelo y el cuerpo, con aroma a cítricos y madera de cedro. 360 ml."
+  },
+  "prix.h.douche": {
+    "fr": "10,50 €",
+    "es": "10,50 €"
+  },
+  "prix.h.douche.fi": {
+    "fr": "7,35 €",
+    "es": "7,35 €"
+  },
+  "hm.deo.nom": {
+    "fr": "Déodorant roll-on",
+    "es": "Desodorante roll-on"
+  },
+  "hm.deo.desc": {
+    "fr": "Anti-transpirant frais et longue durée : la peau reste sèche et parfumée. 50 ml.",
+    "es": "Antitranspirante fresco y de larga duración: la piel se mantiene seca y perfumada. 50 ml."
+  },
+  "prix.h.deo": {
+    "fr": "8,50 €",
+    "es": "8,50 €"
+  },
+  "prix.h.deo.fi": {
+    "fr": "5,95 €",
+    "es": "5,95 €"
+  },
+  "hm.savon.nom": {
+    "fr": "Savon pour les mains",
+    "es": "Jabón de manos"
+  },
+  "hm.savon.desc": {
+    "fr": "Savon liquide au parfum énergisant, qui laisse les mains propres et délicatement parfumées.",
+    "es": "Jabón líquido de aroma energizante, deja las manos limpias y delicadamente perfumadas."
+  },
+  "prix.h.savon": {
+    "fr": "10,50 €",
+    "es": "10,50 €"
+  },
+  "prix.h.savon.fi": {
+    "fr": "7,35 €",
+    "es": "7,35 €"
+  },
+  "hm.cire.nom": {
+    "fr": "Cire coiffante",
+    "es": "Cera de peinado"
+  },
+  "hm.cire.desc": {
+    "fr": "Légère et non grasse, elle tient la coiffure longtemps avec une finition naturelle. 100 g.",
+    "es": "Ligera y no grasa, mantiene el peinado mucho tiempo con un acabado natural. 100 g."
+  },
+  "prix.h.cire": {
+    "fr": "14,50 €",
+    "es": "14,50 €"
+  },
+  "prix.h.cire.fi": {
+    "fr": "10,15 €",
+    "es": "10,15 €"
+  },
+  "hm.huile.nom": {
+    "fr": "Huile de massage",
+    "es": "Aceite de masaje"
+  },
+  "hm.huile.desc": {
+    "fr": "Senteurs d'agrumes, d'herbes et de cannelle pour un moment de détente. Elle nourrit la peau.",
+    "es": "Notas de cítricos, hierbas y canela para un momento de relax. Nutre la piel."
+  },
+  "prix.h.huile": {
+    "fr": "19,00 €",
+    "es": "19,00 €"
+  },
+  "prix.h.huile.fi": {
+    "fr": "13,30 €",
+    "es": "13,30 €"
+  },
+  "hm.g.soins": {
+    "fr": "Soins Masculine",
+    "es": "Cuidado Masculine"
+  },
+  "hm.masc.nom": {
+    "fr": "Masculine",
+    "es": "Masculine"
+  },
+  "hm.masc.desc": {
+    "fr": "Audacieux et raffiné : cardamome, bois de poivre, ambre et bois de oud.",
+    "es": "Audaz y refinado: cardamomo, madera de pimienta, ámbar y madera de oud."
+  },
+  "prix.h.masc": {
+    "fr": "36,50 €",
+    "es": "36,50 €"
+  },
+  "prix.h.masc.fi": {
+    "fr": "25,55 €",
+    "es": "25,55 €"
+  },
+  "hm.shoot.nom": {
+    "fr": "Shooter's Man",
+    "es": "Shooter's Man"
+  },
+  "hm.shoot.desc": {
+    "fr": "Frais et sensuel : notes fruitées, cœur boisé et aquatique, fond de musc, vanille et tonka.",
+    "es": "Fresco y sensual: notas afrutadas, corazón amaderado y acuático, fondo de almizcle, vainilla y tonka."
+  },
+  "prix.h.shoot": {
+    "fr": "37,50 €",
+    "es": "37,50 €"
+  },
+  "prix.h.shoot.fi": {
+    "fr": "26,25 €",
+    "es": "26,25 €"
+  },
+  "hm.baoli.nom": {
+    "fr": "Baoli",
+    "es": "Baoli"
+  },
+  "hm.baoli.desc": {
+    "fr": "Vivifiant : agrumes et notes marines, sur un fond de mousse de chêne, vétiver et ambre.",
+    "es": "Vigorizante: cítricos y notas marinas sobre musgo de roble, vetiver y ámbar."
+  },
+  "prix.h.baoli": {
+    "fr": "37,50 €",
+    "es": "37,50 €"
+  },
+  "prix.h.baoli.fi": {
+    "fr": "26,25 €",
+    "es": "26,25 €"
+  },
+  "hm.power.nom": {
+    "fr": "His Power",
+    "es": "His Power"
+  },
+  "hm.power.desc": {
+    "fr": "Mandarine, gingembre et ananas, puis un cœur épicé de cannelle, santal et lavande.",
+    "es": "Mandarina, jengibre y piña, y luego un corazón especiado de canela, sándalo y lavanda."
+  },
+  "prix.h.power": {
+    "fr": "45,00 €",
+    "es": "45,00 €"
+  },
+  "prix.h.power.fi": {
+    "fr": "31,50 €",
+    "es": "31,50 €"
+  },
+  "hm.unst.nom": {
+    "fr": "Unstoppable",
+    "es": "Unstoppable"
+  },
+  "hm.unst.desc": {
+    "fr": "Édition limitée : un parfum boisé, intense et dynamique.",
+    "es": "Edición limitada: un perfume amaderado, intenso y dinámico."
+  },
+  "prix.h.unst": {
+    "fr": "55,00 €",
+    "es": "55,00 €"
+  },
+  "prix.h.unst.fi": {
+    "fr": "38,50 €",
+    "es": "38,50 €"
+  },
+  "hm.g.parfums": {
+    "fr": "Parfums",
+    "es": "Perfumes"
+  },
+  "hm.cbaoli.nom": {
+    "fr": "Coffret Baoli",
+    "es": "Estuche Baoli"
+  },
+  "hm.cbaoli.desc": {
+    "fr": "Le parfum Baoli, son gel douche et son baume après-rasage, dans une pochette bleu foncé réutilisable.",
+    "es": "El perfume Baoli, su gel de ducha y su bálsamo para después del afeitado, en una bolsa azul oscuro reutilizable."
+  },
+  "prix.h.cbaoli": {
+    "fr": "65,00 €",
+    "es": "65,00 €"
+  },
+  "prix.h.cbaoli.fi": {
+    "fr": "45,50 €",
+    "es": "45,50 €"
+  },
+  "hm.cshoot.nom": {
+    "fr": "Coffret Shooter's Man",
+    "es": "Estuche Shooter's Man"
+  },
+  "hm.cshoot.desc": {
+    "fr": "Le parfum Shooter's Man, son gel douche et son baume après-rasage, dans une pochette marron réutilisable.",
+    "es": "El perfume Shooter's Man, su gel de ducha y su bálsamo para después del afeitado, en una bolsa marrón reutilizable."
+  },
+  "prix.h.cshoot": {
+    "fr": "65,00 €",
+    "es": "65,00 €"
+  },
+  "prix.h.cshoot.fi": {
+    "fr": "45,50 €",
+    "es": "45,50 €"
+  },
+  "hm.g.coffrets": {
+    "fr": "Coffrets cadeaux",
+    "es": "Estuches de regalo"
+  },
+  "cat.beaute": {
+    "fr": "Autres produits de beauté",
+    "es": "Otros productos de belleza"
+  },
+  "hm.alt": {
+    "fr": "La gamme homme Farmasi : parfums Baoli et Shooter's Man, déodorant et shampooing Masculine",
+    "es": "La gama masculina Farmasi: perfumes Baoli y Shooter's Man, desodorante y champú Masculine"
+  },
+  "hm.intro": {
+    "fr": "Des soins simples pour le quotidien et des parfums qui ont du caractère. Une bonne idée de cadeau pour les fêtes !",
+    "es": "Cuidados sencillos para el día a día y perfumes con carácter. ¡Una buena idea de regalo para las fiestas!"
+  },
+  "univers.6.texte": {
+    "fr": "La gamme homme, et d'autres idées beauté à venir.",
+    "es": "La gama masculina, y más ideas de belleza próximamente."
+  },
+  "hm.sur2": {
+    "fr": "Pour <span class='kw'>lui</span>",
+    "es": "Para <span class='kw'>él</span>"
+  },
+  "hm.nom": {
+    "fr": "La gamme Homme",
+    "es": "La gama hombre"
+  },
+  "hm.carte": {
+    "fr": "Soins du quotidien, parfums et coffrets cadeaux.",
+    "es": "Cuidado diario, perfumes y estuches de regalo."
+  },
+  "hm.voir": {
+    "fr": "Voir la gamme",
+    "es": "Ver la gama"
+  },
+  "titre.homme": {
+    "fr": "La gamme Homme · Meli",
+    "es": "La gama hombre · Meli"
+  },
+  "bientot.beaute": {
+    "fr": "D'autres produits de beauté arrivent très bientôt, comme des savons.",
+    "es": "Pronto llegarán más productos de belleza, como jabones."
+  },
+  "bientot.beaute.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20cherche%20un%20produit%20de%20beaut%C3%A9.",
+    "es": "%C2%A1Hola%20Meli!%20Busco%20un%20producto%20de%20belleza."
   }
 }
