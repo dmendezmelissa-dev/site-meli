@@ -1366,3 +1366,18 @@ h1, h2, .encart-titre { text-wrap: balance; }
   .stock-bande-photos img { width: 92px; }
   .stock-bande .btn { width: 100%; text-align: center; }
 }
+
+/* Accueil : les prix évoluent */
+.prix-info-accueil { padding: 0 0 36px; }
+.prix-info { position: relative; max-width: 860px; margin: 0 auto; padding: 18px 26px 18px 58px; border: 1px solid rgba(163, 95, 71, .35); border-radius: 18px; background: rgba(255, 255, 255, .55); }
+.prix-info-icone { position: absolute; left: 22px; top: 17px; color: #A35F47; font-size: 20px; }
+.prix-info p { margin: 0; font-size: 15px; line-height: 1.55; color: #4a433d; }
+.prix-info b { color: #8E4F3A; }
+.prix-info .prix-info-flyer { margin-top: 6px; color: #57624B; font-weight: 600; }
+@media (max-width: 760px) {
+  .prix-info-accueil { padding: 0 0 28px; }
+  .prix-info { padding: 16px 18px 16px 46px; }
+  .prix-info-icone { left: 17px; top: 15px; }
+  .prix-info p { font-size: 14px; }
+}
+.pied-prix { max-width: 720px; margin: 10px auto 12px; font-size: 12.5px; line-height: 1.5; opacity: .8; text-align: center; }

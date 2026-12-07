@@ -3486,5 +3486,21 @@
   "univers.5.texte": {
     "fr": "Des produits dispo tout de suite, sans attendre la livraison.",
     "en": "Products available right away, no waiting for delivery."
+  },
+  "prixinfo.titre": {
+    "fr": "Les prix bougent souvent !",
+    "en": "Prices change often!"
+  },
+  "prixinfo.texte": {
+    "fr": "Mes prix suivent ceux de la boutique Farmasi : ils évoluent avec les promos du moment, qui commencent, se terminent ou se renouvellent, et avec les stocks. Le prix qui compte est toujours celui affiché sur la boutique le jour de ta commande.",
+    "en": "My prices follow the Farmasi shop: they change with current promotions, which start, end or get renewed, and with stock levels. The price that counts is always the one shown in the shop on the day you order."
+  },
+  "prixinfo.flyer": {
+    "fr": "Une promo vue sur un flyer ou une publication s'est peut-être terminée entre-temps : écris-moi, je te dirai ce qui est en cours !",
+    "en": "A promotion you saw on a flyer or a post may have ended in the meantime: message me and I'll tell you what's on right now!"
+  },
+  "footer.prix": {
+    "fr": "Prix indicatifs, mis à jour régulièrement. Promos valables dans la limite des stocks et jusqu'à leur date de fin. Le prix qui fait foi est celui de la boutique Farmasi au moment de la commande.",
+    "en": "Prices are indicative and updated regularly. Promotions are valid while stocks last and until their end date. The price that applies is the one in the Farmasi shop at the time of ordering."
   }
 }
