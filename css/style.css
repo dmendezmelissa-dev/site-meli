@@ -1414,3 +1414,4 @@ h1, h2, .encart-titre { text-wrap: balance; }
 .hp-carte-txt { font-size: 14.5px; color: #5d544c; }
 .pack-page .hp-bloc { margin-top: 10px; }
 @media (max-width: 760px) { .hp-cartes .hp-carte { flex-basis: 100%; } }
+.kit-visuel-cn { width: min(380px, 90%); border-radius: 22px; box-shadow: 0 14px 30px rgba(140, 60, 80, .18); }

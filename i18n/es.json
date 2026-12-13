@@ -3766,5 +3766,69 @@
   "bientot.beaute.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20cherche%20un%20produit%20de%20beaut%C3%A9.",
     "es": "%C2%A1Hola%20Meli!%20Busco%20un%20producto%20de%20belleza."
+  },
+  "kit.cn.nom": {
+    "fr": "Coffret Lèvres Cerise de Noël",
+    "es": "Estuche de labios Cereza de Navidad"
+  },
+  "kit.cn.pour": {
+    "fr": "Pour des lèvres <span class='kw'>couleur cerise</span>",
+    "es": "Para unos labios <span class='kw'>color cereza</span>"
+  },
+  "kit.cn.alt": {
+    "fr": "Le coffret Lèvres Cerise de Noël : Lip Stylo 08 Wild Cherry, Lip Oil Cherry et gloss Royal Cherry Cranberry Pie",
+    "es": "El estuche de labios Cereza de Navidad: Lip Stylo 08 Wild Cherry, Lip Oil Cherry y gloss Royal Cherry Cranberry Pie"
+  },
+  "kit.cn.prix": {
+    "fr": "27,76 €",
+    "es": "27,76 €"
+  },
+  "kit.cn.desc": {
+    "fr": "Trois produits pour des lèvres de fête couleur cerise : un rouge à lèvres intense, une huile pour l'éclat et un gloss pour la touche gourmande. Le petit cadeau parfait pour Noël, à offrir ou à s'offrir.",
+    "es": "Tres productos para unos labios de fiesta color cereza: un pintalabios intenso, un aceite para dar brillo y un gloss para el toque jugoso. El pequeño regalo perfecto para Navidad, para regalar o regalarte."
+  },
+  "kit.cn.st.nom": {
+    "fr": "Rouge à lèvres Lip Stylo",
+    "es": "Pintalabios Lip Stylo"
+  },
+  "kit.cn.st.teinte": {
+    "fr": "teinte 08 Wild Cherry",
+    "es": "tono 08 Wild Cherry"
+  },
+  "kit.cn.st.desc": {
+    "fr": "Une teinte cerise vibrante, à la fois intense et élégante.",
+    "es": "Un tono cereza vibrante, intenso y elegante a la vez."
+  },
+  "kit.cn.oi.nom": {
+    "fr": "Huile pour les lèvres Lip Oil",
+    "es": "Aceite labial Lip Oil"
+  },
+  "kit.cn.oi.teinte": {
+    "fr": "teinte Cherry",
+    "es": "tono Cherry"
+  },
+  "kit.cn.oi.desc": {
+    "fr": "Légère et non collante, elle apporte éclat et hydratation, avec une nuance rouge gourmande. Enrichie en huiles végétales et en vitamine E.",
+    "es": "Ligero y no pegajoso, aporta brillo e hidratación con un matiz rojo jugoso. Enriquecido con aceites vegetales y vitamina E."
+  },
+  "kit.cn.gl.nom": {
+    "fr": "Gloss Royal Cherry",
+    "es": "Gloss Royal Cherry"
+  },
+  "kit.cn.gl.teinte": {
+    "fr": "teinte Cranberry Pie",
+    "es": "tono Cranberry Pie"
+  },
+  "kit.cn.gl.desc": {
+    "fr": "Une teinte baie rose fraîche, à la brillance lumineuse. Sa texture crémeuse glisse sans effort. Édition limitée.",
+    "es": "Un tono baya rosado fresco, con un brillo luminoso. Su textura cremosa se desliza sin esfuerzo. Edición limitada."
+  },
+  "kit.cn.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20coffret%20L%C3%A8vres%20Cerise%20de%20No%C3%ABl%20en%20pochette%20cadeau.",
+    "es": "%C2%A1Hola%20Meli!%20Quisiera%20el%20estuche%20de%20labios%20Cereza%20de%20Navidad%20en%20bolsita%20de%20regalo."
+  },
+  "titre.kit_cn": {
+    "fr": "Coffret Lèvres Cerise de Noël · Meli",
+    "es": "Estuche Cereza de Navidad · Meli"
   }
 }

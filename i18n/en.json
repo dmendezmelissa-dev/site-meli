@@ -3766,5 +3766,69 @@
   "bientot.beaute.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20cherche%20un%20produit%20de%20beaut%C3%A9.",
     "en": "Hi%20Meli!%20I%27m%20looking%20for%20a%20beauty%20product."
+  },
+  "kit.cn.nom": {
+    "fr": "Coffret Lèvres Cerise de Noël",
+    "en": "Cherry Christmas lip set"
+  },
+  "kit.cn.pour": {
+    "fr": "Pour des lèvres <span class='kw'>couleur cerise</span>",
+    "en": "For <span class='kw'>cherry-red</span> lips"
+  },
+  "kit.cn.alt": {
+    "fr": "Le coffret Lèvres Cerise de Noël : Lip Stylo 08 Wild Cherry, Lip Oil Cherry et gloss Royal Cherry Cranberry Pie",
+    "en": "The Cherry Christmas lip set: Lip Stylo 08 Wild Cherry, Lip Oil Cherry and Royal Cherry Cranberry Pie gloss"
+  },
+  "kit.cn.prix": {
+    "fr": "27,76 €",
+    "en": "€27.76"
+  },
+  "kit.cn.desc": {
+    "fr": "Trois produits pour des lèvres de fête couleur cerise : un rouge à lèvres intense, une huile pour l'éclat et un gloss pour la touche gourmande. Le petit cadeau parfait pour Noël, à offrir ou à s'offrir.",
+    "en": "Three products for festive cherry-coloured lips: an intense lipstick, a lip oil for shine and a gloss for a juicy finishing touch. The perfect little Christmas gift, to give or to treat yourself."
+  },
+  "kit.cn.st.nom": {
+    "fr": "Rouge à lèvres Lip Stylo",
+    "en": "Lip Stylo lipstick"
+  },
+  "kit.cn.st.teinte": {
+    "fr": "teinte 08 Wild Cherry",
+    "en": "shade 08 Wild Cherry"
+  },
+  "kit.cn.st.desc": {
+    "fr": "Une teinte cerise vibrante, à la fois intense et élégante.",
+    "en": "A vibrant cherry shade, both intense and elegant."
+  },
+  "kit.cn.oi.nom": {
+    "fr": "Huile pour les lèvres Lip Oil",
+    "en": "Lip Oil"
+  },
+  "kit.cn.oi.teinte": {
+    "fr": "teinte Cherry",
+    "en": "shade Cherry"
+  },
+  "kit.cn.oi.desc": {
+    "fr": "Légère et non collante, elle apporte éclat et hydratation, avec une nuance rouge gourmande. Enrichie en huiles végétales et en vitamine E.",
+    "en": "Light and non-sticky, it adds shine and moisture with a juicy red tint. Enriched with plant oils and vitamin E."
+  },
+  "kit.cn.gl.nom": {
+    "fr": "Gloss Royal Cherry",
+    "en": "Royal Cherry gloss"
+  },
+  "kit.cn.gl.teinte": {
+    "fr": "teinte Cranberry Pie",
+    "en": "shade Cranberry Pie"
+  },
+  "kit.cn.gl.desc": {
+    "fr": "Une teinte baie rose fraîche, à la brillance lumineuse. Sa texture crémeuse glisse sans effort. Édition limitée.",
+    "en": "A fresh pinky-berry shade with a radiant shine. Its creamy texture glides on effortlessly. Limited edition."
+  },
+  "kit.cn.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20coffret%20L%C3%A8vres%20Cerise%20de%20No%C3%ABl%20en%20pochette%20cadeau.",
+    "en": "Hi%20Meli!%20I%27d%20like%20the%20Cherry%20Christmas%20lip%20set%20in%20a%20gift%20pouch."
+  },
+  "titre.kit_cn": {
+    "fr": "Coffret Lèvres Cerise de Noël · Meli",
+    "en": "Cherry Christmas lip set · Meli"
   }
 }
