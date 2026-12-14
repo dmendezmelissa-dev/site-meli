@@ -1333,12 +1333,12 @@ h1, h2, .encart-titre { text-wrap: balance; }
 .stock-deco-cm { width: 46%; right: -4%; bottom: 2%; }
 .stock-carte h3 { font-family: "Lora", serif; font-weight: 500; font-size: 20px; line-height: 1.2; margin: 10px 0 6px; }
 .stock-desc { font-size: 14.5px; line-height: 1.45; color: #5d544c; margin: 0 0 12px; }
-.stock-prix { margin: auto 0 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.stock-prix { margin: 0 0 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .stock-pastille { display: inline-block; padding: 7px 16px 6px; border-radius: 999px; background: #7A1027; color: #FFF6EC; font-weight: 700; font-size: 17px; }
 .stock-pastille small { font-weight: 500; font-size: .82em; }
 .stock-prix2 { font-size: 14px; color: #6b625a; }
 .stock-prix2 s { color: #8a8178; }
-.stock-btn { margin-top: 0; }
+.stock-btn { margin-top: auto; }
 .stock-note { text-align: center; max-width: 640px; margin: 30px auto 0; color: #6b625a; }
 @media (max-width: 900px) { .stock-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
 @media (max-width: 760px) {
@@ -1415,3 +1415,15 @@ h1, h2, .encart-titre { text-wrap: balance; }
 .pack-page .hp-bloc { margin-top: 10px; }
 @media (max-width: 760px) { .hp-cartes .hp-carte { flex-basis: 100%; } }
 .kit-visuel-cn { width: min(380px, 90%); border-radius: 22px; box-shadow: 0 14px 30px rgba(140, 60, 80, .18); }
+.stock-visuel .stock-photo { mix-blend-mode: normal; object-fit: cover; border-radius: 18px; }
+.stock-visuel:has(.stock-photo)::after { display: none; }
+.stock-carte > .stock-btn { margin-top: auto; }
+/* Cartes du stock : titres, textes, bulles de prix et boutons alignés d'une carte à l'autre */
+@supports (grid-template-rows: subgrid) {
+  .stock-grille { row-gap: 0; }
+  .stock-carte { display: grid; grid-row: span 5; grid-template-rows: subgrid; justify-items: center; align-content: start; margin-bottom: 26px; }
+  .stock-carte h3, .stock-carte .stock-desc { align-self: start; }
+  .stock-carte .stock-prix { align-self: start; margin: 0 0 14px; }
+  .stock-carte > .stock-btn { align-self: end; margin-top: 0; }
+  @media (max-width: 900px) { .stock-carte { margin-bottom: 14px; } }
+}

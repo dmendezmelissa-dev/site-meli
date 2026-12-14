@@ -3830,5 +3830,25 @@
   "titre.kit_cn": {
     "fr": "Coffret Lèvres Cerise de Noël · Meli",
     "es": "Estuche Cereza de Navidad · Meli"
+  },
+  "stock.ir.nom": {
+    "fr": "Duo Intensive Repair",
+    "es": "Dúo Intensive Repair"
+  },
+  "stock.ir.desc": {
+    "fr": "Shampoing et masque Dr. C. Tuna pour les cheveux secs et abîmés.",
+    "es": "Champú y mascarilla Dr. C. Tuna para el cabello seco y dañado."
+  },
+  "stock.ir.prix": {
+    "fr": "37 € <small>les deux</small>",
+    "es": "37 € <small>los dos</small>"
+  },
+  "stock.ir.prix2": {
+    "fr": "<s>41 €</s> ou à l'unité : shampoing 22,50 €, masque 18,50 €",
+    "es": "<s>41 €</s> o por separado: champú 22,50 €, mascarilla 18,50 €"
+  },
+  "stock.ir.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20duo%20Intensive%20Repair%20de%20ton%20stock.",
+    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20d%C3%BAo%20Intensive%20Repair%20de%20tu%20stock."
   }
 }

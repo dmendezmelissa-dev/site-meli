@@ -3830,5 +3830,25 @@
   "titre.kit_cn": {
     "fr": "Coffret Lèvres Cerise de Noël · Meli",
     "en": "Cherry Christmas lip set · Meli"
+  },
+  "stock.ir.nom": {
+    "fr": "Duo Intensive Repair",
+    "en": "Intensive Repair duo"
+  },
+  "stock.ir.desc": {
+    "fr": "Shampoing et masque Dr. C. Tuna pour les cheveux secs et abîmés.",
+    "en": "Dr. C. Tuna shampoo and mask for dry, damaged hair."
+  },
+  "stock.ir.prix": {
+    "fr": "37 € <small>les deux</small>",
+    "en": "€37 <small>for both</small>"
+  },
+  "stock.ir.prix2": {
+    "fr": "<s>41 €</s> ou à l'unité : shampoing 22,50 €, masque 18,50 €",
+    "en": "<s>€41</s> or separately: shampoo €22.50, mask €18.50"
+  },
+  "stock.ir.wa": {
+    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20duo%20Intensive%20Repair%20de%20ton%20stock.",
+    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Intensive%20Repair%20duo%20from%20your%20stock."
   }
 }
