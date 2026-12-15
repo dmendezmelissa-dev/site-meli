@@ -3303,14 +3303,6 @@
     "fr": "Voir ma boutique",
     "es": "Ver mi tienda"
   },
-  "stock.gl.prix2": {
-    "fr": "ou 9,90 € l'unité",
-    "es": "o 9,90 € cada uno"
-  },
-  "stock.gl.wa": {
-    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20les%20baumes%20%C3%A0%20l%C3%A8vres%20Glowy%20de%20ton%20stock.",
-    "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20los%20b%C3%A1lsamos%20labiales%20Glowy%20de%20tu%20stock."
-  },
   "stock.gl.nom": {
     "fr": "Baumes à lèvres Glowy",
     "es": "Bálsamos labiales Glowy"
@@ -3850,5 +3842,17 @@
   "stock.ir.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20duo%20Intensive%20Repair%20de%20ton%20stock.",
     "es": "%C2%A1Hola%20Meli!%20Me%20gustar%C3%ADa%20reservar%20el%20d%C3%BAo%20Intensive%20Repair%20de%20tu%20stock."
+  },
+  "stock.vendu": {
+    "fr": "Vendu !",
+    "es": "¡Vendido!"
+  },
+  "stock.boutique": {
+    "fr": "Commander",
+    "es": "Pedir"
+  },
+  "stock.vendu.txt2": {
+    "fr": "Plus chez moi, mais dispo sur ma boutique",
+    "es": "Ya no lo tengo, pero está en mi tienda"
   }
 }

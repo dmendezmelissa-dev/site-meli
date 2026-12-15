@@ -1427,3 +1427,13 @@ h1, h2, .encart-titre { text-wrap: balance; }
   .stock-carte > .stock-btn { align-self: end; margin-top: 0; }
   @media (max-width: 900px) { .stock-carte { margin-bottom: 14px; } }
 }
+
+/* Stock : produit vendu, laissé visible et barré */
+.stock-vendu .stock-produit, .stock-vendu .stock-deco { filter: grayscale(.85); opacity: .55; }
+.stock-tampon { position: absolute; z-index: 3; left: 50%; top: 46%; transform: translate(-50%, -50%) rotate(-12deg); padding: 8px 22px 7px; border: 3px solid #7A1027; border-radius: 12px; color: #7A1027; background: rgba(255, 246, 236, .85); font-weight: 700; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; }
+.stock-vendu h3, .stock-vendu .stock-desc { opacity: .65; }
+.stock-vendu .stock-pastille { background: #B9A99C; }
+.stock-vendu .stock-pastille s { text-decoration-thickness: 2px; }
+.stock-vendu .stock-prix2 { color: #7A1027; font-weight: 700; }
+.stock-btn-prevenir { background: transparent; color: var(--terra-b); border: 2px solid var(--terra); }
+@media (max-width: 900px) { .stock-tampon { font-size: 17px; padding: 6px 14px 5px; border-width: 2px; } }

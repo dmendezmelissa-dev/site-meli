@@ -3303,14 +3303,6 @@
     "fr": "Voir ma boutique",
     "en": "Visit my shop"
   },
-  "stock.gl.prix2": {
-    "fr": "ou 9,90 € l'unité",
-    "en": "or €9.90 each"
-  },
-  "stock.gl.wa": {
-    "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20les%20baumes%20%C3%A0%20l%C3%A8vres%20Glowy%20de%20ton%20stock.",
-    "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Glowy%20lip%20balms%20from%20your%20stock."
-  },
   "stock.gl.nom": {
     "fr": "Baumes à lèvres Glowy",
     "en": "Glowy lip balms"
@@ -3850,5 +3842,17 @@
   "stock.ir.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20r%C3%A9server%20le%20duo%20Intensive%20Repair%20de%20ton%20stock.",
     "en": "Hi%20Meli!%20I%20would%20like%20to%20reserve%20the%20Intensive%20Repair%20duo%20from%20your%20stock."
+  },
+  "stock.vendu": {
+    "fr": "Vendu !",
+    "en": "Sold!"
+  },
+  "stock.boutique": {
+    "fr": "Commander",
+    "en": "Order"
+  },
+  "stock.vendu.txt2": {
+    "fr": "Plus chez moi, mais dispo sur ma boutique",
+    "en": "Gone from my stock, but available in my shop"
   }
 }
