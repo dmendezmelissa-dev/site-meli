@@ -2779,6 +2779,10 @@
     "fr": "15,75 €",
     "en": "€15.75"
   },
+  "prix.v.945": {
+    "fr": "9,45 €",
+    "en": "€9.45"
+  },
   "pack.ir.ma.nom": {
     "fr": "Masque",
     "en": "Mask"
@@ -2816,8 +2820,8 @@
     "en": "You save €13.44"
   },
   "pack.ir.separes": {
-    "fr": "Achetés un par un, les trois produits font 56,00 € : en set, tu gagnes déjà 11,20 €.",
-    "en": "Bought one by one, the three products come to €56.00: as a set, you already save €11.20."
+    "fr": "Achetés un par un, les trois produits font 47,00 € : en set, tu gagnes déjà 2,20 €.",
+    "en": "Bought one by one, the three products come to €47.00: as a set, you already save €2.20."
   },
   "pack.ir.livraison": {
     "fr": "Livraison : 7,50 €, offerte dès 125 € d'achat.",
@@ -3636,12 +3640,12 @@
     "en": "Invigorating: citrus and marine notes over oakmoss, vetiver and amber."
   },
   "prix.h.baoli": {
-    "fr": "22,50 €",
-    "en": "€22.50"
+    "fr": "37,50 €",
+    "en": "€37.50"
   },
   "prix.h.baoli.fi": {
-    "fr": "15,75 €",
-    "en": "€15.75"
+    "fr": "26,25 €",
+    "en": "€26.25"
   },
   "hm.power.nom": {
     "fr": "His Power",
