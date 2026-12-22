@@ -1516,8 +1516,8 @@
     "es": "Kit Cereza Real"
   },
   "kit.rc.prix": {
-    "fr": "41,00 €",
-    "es": "41,00 €"
+    "fr": "33,50 €",
+    "es": "33,50 €"
   },
   "kit.rc.desc": {
     "fr": "Toute la gamme Cerise Royale pour le corps : on se lave, on nourrit sa peau, et on garde un parfum gourmand de cerise jusqu'au bout des doigts.",
@@ -2248,8 +2248,8 @@
     "es": "Un jabón con relieves para masajear en la ducha, con finas partículas de hueso de albaricoque que exfolian con suavidad. Menta, alcanfor y mentol para un efecto fresco y energizante, y una nota de pimentón ligeramente especiada."
   },
   "kit.pa.prix": {
-    "fr": "20,00 €",
-    "es": "20,00 €"
+    "fr": "16,40 €",
+    "es": "16,40 €"
   },
   "kit.pa.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Paprika%20en%20pochette%20cadeau.",
@@ -2288,8 +2288,8 @@
     "es": "Con castaño de Indias, árnica, menta y mentol: un gel fresco que aporta una sensación de ligereza, ideal para las piernas cansadas después de un largo día de pie o después del deporte. El romero y el aceite de jojoba hidratan y nutren la piel."
   },
   "kit.ge.prix": {
-    "fr": "22,00 €",
-    "es": "22,00 €"
+    "fr": "17,60 €",
+    "es": "17,60 €"
   },
   "kit.ge.wa": {
     "fr": "Bonjour%20Meli%20!%20Je%20voudrais%20le%20kit%20Gels%20de%20massage%20en%20pochette%20cadeau.",
@@ -2760,8 +2760,8 @@
     "es": "Intensive Repair · Meli"
   },
   "pack.ir.desc": {
-    "fr": "Une routine en trois gestes pour les cheveux fragilisés par les colorations, la chaleur du lisseur ou le soleil : on lave, on répare, on protège. En set, les trois produits te reviennent moins cher qu'un par un.",
-    "es": "Una rutina en tres pasos para el cabello debilitado por los tintes, el calor de la plancha o el sol: lavar, reparar, proteger. En set, los tres productos te salen más baratos que por separado."
+    "fr": "Une routine en trois gestes pour les cheveux fragilisés par les colorations, la chaleur du lisseur ou le soleil : on lave, on répare, on protège.",
+    "es": "Una rutina en tres pasos para el cabello debilitado por los tintes, el calor de la plancha o el sol: lavar, reparar, proteger."
   },
   "pack.ir.sh.nom": {
     "fr": "Shampoing",
@@ -2782,6 +2782,10 @@
   "prix.v.945": {
     "fr": "9,45 €",
     "es": "9,45 €"
+  },
+  "prix.v.907": {
+    "fr": "9,07 €",
+    "es": "9,07 €"
   },
   "pack.ir.ma.nom": {
     "fr": "Masque",
@@ -2820,8 +2824,8 @@
     "es": "Ahorras 13,44 €"
   },
   "pack.ir.separes": {
-    "fr": "Achetés un par un, les trois produits font 47,00 € : en set, tu gagnes déjà 2,20 €.",
-    "es": "Por separado, los tres productos cuestan 47,00 €: en set, ya ahorras 2,20 €."
+    "fr": "Achetés un par un, les trois produits font 41,45 € aujourd'hui grâce aux promos : en ce moment, c'est moins cher que le set.",
+    "es": "Por separado, los tres productos cuestan 41,45 € hoy gracias a las promociones: ahora mismo, sale más barato que el set."
   },
   "pack.ir.livraison": {
     "fr": "Livraison : 7,50 €, offerte dès 125 € d'achat.",
@@ -3280,8 +3284,8 @@
     "es": "16,80 €"
   },
   "pack.mg.total_note": {
-    "fr": "Le total est calculé avec le Recharge et l'Aloe Glow mangue. Le Pre-Workout est au même prix que le Recharge : avec lui à la place, le total ne change pas.",
-    "es": "El total se calcula con el Recharge y el Aloe Glow de mango. El Pre-Workout cuesta lo mismo que el Recharge: con él en su lugar, el total no cambia."
+    "fr": "Le total est calculé avec le Recharge et l'Aloe Glow mangue. Avec le Pre-Workout à la place du Recharge, le total baisse de 16,00 €.",
+    "es": "El total se calcula con el Recharge y el Aloe Glow de mango. Con el Pre-Workout en lugar del Recharge, el total baja 16,00 €."
   },
   "mq.tag": {
     "fr": "Spécial fêtes",
@@ -3640,12 +3644,12 @@
     "es": "Vigorizante: cítricos y notas marinas sobre musgo de roble, vetiver y ámbar."
   },
   "prix.h.baoli": {
-    "fr": "37,50 €",
-    "es": "37,50 €"
+    "fr": "22,50 €",
+    "es": "22,50 €"
   },
   "prix.h.baoli.fi": {
-    "fr": "26,25 €",
-    "es": "26,25 €"
+    "fr": "15,75 €",
+    "es": "15,75 €"
   },
   "hm.power.nom": {
     "fr": "His Power",
