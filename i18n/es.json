@@ -1372,20 +1372,20 @@
     "es": "pequeños precios"
   },
   "choix.kits.titre": {
-    "fr": "Mes petits kits de fêtes",
-    "es": "Mis pequeños kits de fiestas"
+    "fr": "Mes petits kits",
+    "es": "Mis pequeños kits"
   },
   "choix.kits.texte": {
     "fr": "Des petits kits à petits prix, composés par moi.",
     "es": "Pequeños kits a pequeños precios, preparados por mí."
   },
   "titre.kits": {
-    "fr": "Mes petits kits de fêtes · Meli",
-    "es": "Mis pequeños kits de fiestas · Meli"
+    "fr": "Mes petits kits · Meli",
+    "es": "Mis pequeños kits · Meli"
   },
   "kits.titre": {
-    "fr": "Mes petits kits <span class=\"kw\">de fêtes</span>",
-    "es": "Mis pequeños kits <span class=\"kw\">de fiestas</span>"
+    "fr": "Mes petits <span class=\"kw\">kits</span>",
+    "es": "Mis pequeños <span class=\"kw\">kits</span>"
   },
   "kits.texte": {
     "fr": "Des petits kits à petits prix, que je compose moi-même avec mes produits préférés. Parfaits pour un petit cadeau, une attention pour quelqu'un qui compte, ou pour te faire plaisir.",
@@ -3867,8 +3867,12 @@
     "fr": "3,19 €",
     "es": "3,19 €"
   },
-  "kits.badge": {
-    "fr": "Fêtes 2026",
-    "es": "Fiestas 2026"
+  "kit.rupture": {
+    "fr": "Victime de son succès : bientôt de retour !",
+    "es": "¡Víctima de su éxito: pronto de vuelta!"
+  },
+  "kit.autres": {
+    "fr": "Découvrir d'autres produits",
+    "es": "Descubre otros productos"
   }
 }

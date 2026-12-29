@@ -1372,20 +1372,20 @@
     "en": "little prices"
   },
   "choix.kits.titre": {
-    "fr": "Mes petits kits de fêtes",
-    "en": "My little holiday kits"
+    "fr": "Mes petits kits",
+    "en": "My little kits"
   },
   "choix.kits.texte": {
     "fr": "Des petits kits à petits prix, composés par moi.",
     "en": "Little kits at little prices, put together by me."
   },
   "titre.kits": {
-    "fr": "Mes petits kits de fêtes · Meli",
-    "en": "My little holiday kits · Meli"
+    "fr": "Mes petits kits · Meli",
+    "en": "My little kits · Meli"
   },
   "kits.titre": {
-    "fr": "Mes petits kits <span class=\"kw\">de fêtes</span>",
-    "en": "My little <span class=\"kw\">holiday kits</span>"
+    "fr": "Mes petits <span class=\"kw\">kits</span>",
+    "en": "My little <span class=\"kw\">kits</span>"
   },
   "kits.texte": {
     "fr": "Des petits kits à petits prix, que je compose moi-même avec mes produits préférés. Parfaits pour un petit cadeau, une attention pour quelqu'un qui compte, ou pour te faire plaisir.",
@@ -3867,8 +3867,12 @@
     "fr": "3,19 €",
     "en": "€3.19"
   },
-  "kits.badge": {
-    "fr": "Fêtes 2026",
-    "en": "Holidays 2026"
+  "kit.rupture": {
+    "fr": "Victime de son succès : bientôt de retour !",
+    "en": "So popular it sold out: back soon!"
+  },
+  "kit.autres": {
+    "fr": "Découvrir d'autres produits",
+    "en": "Discover other products"
   }
 }
