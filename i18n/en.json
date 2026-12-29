@@ -3874,5 +3874,17 @@
   "kit.autres": {
     "fr": "Découvrir d'autres produits",
     "en": "Discover other products"
+  },
+  "kits.acc.surtitre": {
+    "fr": "Petits prix",
+    "en": "Small prices"
+  },
+  "kits.acc.titre": {
+    "fr": "Mes petits <span class=\"kw\">kits</span>",
+    "en": "My little <span class=\"kw\">kits</span>"
+  },
+  "kits.acc.texte": {
+    "fr": "Des petits kits que je compose moi-même, déjà emballés et prêts à offrir.",
+    "en": "Little kits I put together myself, already wrapped and ready to give."
   }
 }

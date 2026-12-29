@@ -1363,6 +1363,8 @@ h1, h2, .encart-titre { text-wrap: balance; }
 .stock-bande-photos { display: flex; isolation: auto; }
 .stock-bande-photos img { width: 96px; height: auto; mix-blend-mode: multiply; margin-left: -14px; }
 .stock-bande .btn { white-space: nowrap; }
+.kits-accueil .stock-bande-photos { gap: 8px; }
+.kits-accueil .stock-bande-photos img { width: 84px; height: 104px; object-fit: cover; border-radius: 16px; mix-blend-mode: normal; margin-left: 0; box-shadow: 0 6px 14px rgba(120, 80, 50, .14); }
 @media (max-width: 760px) {
   .stock-accueil { padding: 0 0 28px; }
   .stock-bande { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 12px; padding: 22px 18px; }
