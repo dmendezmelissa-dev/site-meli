@@ -1363,6 +1363,14 @@ h1, h2, .encart-titre { text-wrap: balance; }
 .stock-bande-photos { display: flex; isolation: auto; }
 .stock-bande-photos img { width: 96px; height: auto; mix-blend-mode: multiply; margin-left: -14px; }
 .stock-bande .btn { white-space: nowrap; }
+/* Accueil : couleurs des bandes (choix de Meli du 29/12/2026) : stock en sauge clair, petits kits en rose et bordeaux */
+.stock-accueil .stock-bande { background: linear-gradient(180deg, #EEF0E6 0%, #E1E6D6 100%); }
+.stock-accueil .stock-bande .btn { background: var(--sauge); border-color: var(--sauge); color: var(--blanc); }
+.stock-accueil .stock-bande .eyebrow, .stock-accueil .stock-bande .kw { color: var(--sauge-b); }
+.kits-accueil .stock-bande { background: linear-gradient(180deg, #F8E9E9 0%, #F0D6D8 100%); }
+.kits-accueil .stock-bande .btn { background: #8E1B2E; border-color: #8E1B2E; color: var(--blanc); }
+.kits-accueil .stock-bande .eyebrow, .kits-accueil .stock-bande .kw { color: #8E1B2E; }
+@media (hover: hover) { .stock-accueil .stock-bande:hover .btn { background: var(--sauge-b); border-color: var(--sauge-b); } .kits-accueil .stock-bande:hover .btn { background: #761526; border-color: #761526; } }
 .kits-accueil .stock-bande-photos { gap: 8px; }
 .kits-accueil .stock-bande-photos img { width: 84px; height: 104px; object-fit: cover; border-radius: 16px; mix-blend-mode: normal; margin-left: 0; box-shadow: 0 6px 14px rgba(120, 80, 50, .14); }
 @media (max-width: 760px) {
